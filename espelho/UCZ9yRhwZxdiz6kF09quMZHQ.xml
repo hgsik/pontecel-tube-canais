@@ -29,7 +29,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="212" average="5.00" min="1" max="5"/>
-    <media:statistics views="24312"/>
+    <media:statistics views="24382"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="113" average="5.00" min="1" max="5"/>
-    <media:statistics views="4682"/>
+    <media:statistics views="4691"/>
    </media:community>
   </media:group>
  </entry>
@@ -75,7 +75,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="75" average="5.00" min="1" max="5"/>
-    <media:statistics views="4281"/>
+    <media:statistics views="4288"/>
    </media:community>
   </media:group>
  </entry>
@@ -98,7 +98,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="79" average="5.00" min="1" max="5"/>
-    <media:statistics views="2421"/>
+    <media:statistics views="2423"/>
    </media:community>
   </media:group>
  </entry>
@@ -121,7 +121,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="98" average="5.00" min="1" max="5"/>
-    <media:statistics views="16885"/>
+    <media:statistics views="16890"/>
    </media:community>
   </media:group>
  </entry>
@@ -144,7 +144,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="83" average="5.00" min="1" max="5"/>
-    <media:statistics views="6961"/>
+    <media:statistics views="6971"/>
    </media:community>
   </media:group>
  </entry>
@@ -167,7 +167,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="71" average="5.00" min="1" max="5"/>
-    <media:statistics views="2199"/>
+    <media:statistics views="2209"/>
    </media:community>
   </media:group>
  </entry>
@@ -190,7 +190,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="56" average="5.00" min="1" max="5"/>
-    <media:statistics views="1692"/>
+    <media:statistics views="1696"/>
    </media:community>
   </media:group>
  </entry>
@@ -212,8 +212,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/na3yi0e13uM/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="101" average="5.00" min="1" max="5"/>
-    <media:statistics views="1947"/>
+    <media:starRating count="102" average="5.00" min="1" max="5"/>
+    <media:statistics views="1950"/>
    </media:community>
   </media:group>
  </entry>
@@ -251,7 +251,7 @@
    <uri>https://www.youtube.com/channel/UCZ9yRhwZxdiz6kF09quMZHQ</uri>
   </author>
   <published>2026-11-18T23:55:11+00:00</published>
-  <updated>2026-11-20T21:11:36+00:00</updated>
+  <updated>2026-11-28T19:49:38+00:00</updated>
   <media:group>
    <media:title>EP 92 | Viver Sertanejo | Baqueado (Giovani Avelar, Peagá, Henrique Reis, Fábio Jr., César Zocante)</media:title>
    <media:content url="https://www.youtube.com/v/KufZaGJfVo8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -259,7 +259,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="131" average="5.00" min="1" max="5"/>
-    <media:statistics views="41907"/>
+    <media:statistics views="41916"/>
    </media:community>
   </media:group>
  </entry>
@@ -282,7 +282,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="112" average="5.00" min="1" max="5"/>
-    <media:statistics views="2469"/>
+    <media:statistics views="2475"/>
    </media:community>
   </media:group>
  </entry>
@@ -375,7 +375,7 @@ https://x.com/cantordaniel
 https://www.tiktok.com/@cantordaniel</media:description>
    <media:community>
     <media:starRating count="182" average="5.00" min="1" max="5"/>
-    <media:statistics views="3316"/>
+    <media:statistics views="3330"/>
    </media:community>
   </media:group>
  </entry>
@@ -397,8 +397,8 @@ https://www.tiktok.com/@cantordaniel</media:description>
    <media:thumbnail url="https://i2.ytimg.com/vi/aCQYBOv5bTs/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="223" average="5.00" min="1" max="5"/>
-    <media:statistics views="13281"/>
+    <media:starRating count="224" average="5.00" min="1" max="5"/>
+    <media:statistics views="13336"/>
    </media:community>
   </media:group>
  </entry>
