@@ -21,7 +21,7 @@
    <uri>https://www.youtube.com/channel/UCbVwJCxsVbmaP1PFmbGQDeQ</uri>
   </author>
   <published>2026-12-01T13:00:08+00:00</published>
-  <updated>2026-12-01T13:20:12+00:00</updated>
+  <updated>2026-12-03T20:41:57+00:00</updated>
   <media:group>
    <media:title>Eyshila - Deus Está Fazendo (Abraão) (Clipe Oficial MK Music)</media:title>
    <media:content url="https://www.youtube.com/v/c3zTZKdv1C4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -157,8 +157,8 @@ Engº de Masterização Apple: Luciano Vassao
 ======================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="3418" average="5.00" min="1" max="5"/>
-    <media:statistics views="76983"/>
+    <media:starRating count="4136" average="5.00" min="1" max="5"/>
+    <media:statistics views="117640"/>
    </media:community>
   </media:group>
  </entry>
@@ -264,8 +264,8 @@ Eng° de Mixagem: Vitor Farias da Silva e Michel Nascimento
 ============================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="1946" average="5.00" min="1" max="5"/>
-    <media:statistics views="65607"/>
+    <media:starRating count="2179" average="5.00" min="1" max="5"/>
+    <media:statistics views="95475"/>
    </media:community>
   </media:group>
  </entry>
@@ -410,8 +410,8 @@ Direção de vídeo: Glenio Jr. e Lucas Jales
 ============================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="1122" average="5.00" min="1" max="5"/>
-    <media:statistics views="44959"/>
+    <media:starRating count="1170" average="5.00" min="1" max="5"/>
+    <media:statistics views="61269"/>
    </media:community>
   </media:group>
  </entry>
@@ -566,7 +566,7 @@ Eng° de Mixagem: Leandro Simoes
 ======================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="38" average="5.00" min="1" max="5"/>
+    <media:starRating count="49" average="5.00" min="1" max="5"/>
     <media:statistics views="2"/>
    </media:community>
   </media:group>
@@ -582,7 +582,7 @@ Este é um lançamento gospel da gravadora MK Music.</media:description>
    <uri>https://www.youtube.com/channel/UCbVwJCxsVbmaP1PFmbGQDeQ</uri>
   </author>
   <published>2026-11-24T13:00:09+00:00</published>
-  <updated>2026-11-26T13:57:52+00:00</updated>
+  <updated>2026-12-03T14:41:27+00:00</updated>
   <media:group>
    <media:title>Sarah Farias - A Revelação de Jesus (Ao Vivo) (Clipe Oficial MK Music)</media:title>
    <media:content url="https://www.youtube.com/v/Fo4LLPOEQ4U?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -697,8 +697,8 @@ Eng° de Mixagem: Thiago da Silva Gomes
 ======================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="2306" average="5.00" min="1" max="5"/>
-    <media:statistics views="82018"/>
+    <media:starRating count="2335" average="5.00" min="1" max="5"/>
+    <media:statistics views="84504"/>
    </media:community>
   </media:group>
  </entry>
@@ -829,8 +829,8 @@ Engº de Masterização Apple: Ricardo Garcia
 ==================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="2280" average="5.00" min="1" max="5"/>
-    <media:statistics views="104873"/>
+    <media:starRating count="2326" average="5.00" min="1" max="5"/>
+    <media:statistics views="109842"/>
    </media:community>
   </media:group>
  </entry>
@@ -950,8 +950,8 @@ Eng° de Mixagem: Dan Mezadri
 =========================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="4084" average="5.00" min="1" max="5"/>
-    <media:statistics views="423554"/>
+    <media:starRating count="4247" average="5.00" min="1" max="5"/>
+    <media:statistics views="468948"/>
    </media:community>
   </media:group>
  </entry>
@@ -1111,8 +1111,173 @@ Engº de Masterização Apple: Lu Vassao
 =======================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="1182" average="5.00" min="1" max="5"/>
-    <media:statistics views="91141"/>
+    <media:starRating count="1187" average="5.00" min="1" max="5"/>
+    <media:statistics views="91982"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:8YIbjHqgN-g</id>
+  <yt:videoId>8YIbjHqgN-g</yt:videoId>
+  <yt:channelId>UCbVwJCxsVbmaP1PFmbGQDeQ</yt:channelId>
+  <title>Elaine Martins - O Senhor Vai À Frente (Ao Vivo) (Clipe Oficial MK Music)</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=8YIbjHqgN-g"/>
+  <author>
+   <name>MK MUSIC</name>
+   <uri>https://www.youtube.com/channel/UCbVwJCxsVbmaP1PFmbGQDeQ</uri>
+  </author>
+  <published>2026-11-12T17:45:17+00:00</published>
+  <updated>2026-12-03T20:01:05+00:00</updated>
+  <media:group>
+   <media:title>Elaine Martins - O Senhor Vai À Frente (Ao Vivo) (Clipe Oficial MK Music)</media:title>
+   <media:content url="https://www.youtube.com/v/8YIbjHqgN-g?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8YIbjHqgN-g/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Clipe oficial da música &quot;O Senhor Vai À Frente (Ao Vivo)&quot;, novo single da cantora Elaine Martins, em breve disponível em todas as plataformas digitais. 
+
+OUÇA NAS PLATAFORMAS: Em Breve 
+
+#ElaineMartins #OSenhorAFrente #ClipeOficial #Lançamento
+===========================
+
+• ACESSE A PLAYLIST COMPLETA DA ELAINE MARTINS: https://gospel.mk/playlistclipeselainemartins
+
+• ASSISTA A OUTROS LANÇAMENTOS DA ELAINE MARTINS:
+A Palavra: https://gospel.mk/clipeapalavra
+Fé/De Valor em Valor: https://gospel.mk/clipefedevaloremvalor
+Reverência: https://gospel.mk/clipereverenciaaovivo
+Nunca Mais: https://gospel.mk/clipenuncamais 
+Cartas Vivas: https://gospel.mk/clipecartasvivas
+O Segredo Pra Vencer: https://gospel.mk/clipeosegredopravencer
+Reaja: https://gospel.mk/clipereaja
+Fui Eu: https://gospel.mk/clipefuieu
+Jesus Voltará: https://gospel.mk/clipejesusvoltara
+Exército de Deus: https://gospel.mk/clipeexercitodedeus
+A Senha: https://gospel.mk/clipeasenha
+Mergulhar: https://gospel.mk/clipemergulhar
+Não Paro de Crer: https://gospel.mk/clipenaoparodecrer
+Pode Descansar: https://gospel.mk/clipepodedescansar
+Há Um Deus No Céu: https://gospel.mk/clipehaumdeusnoceu
+O Projeto é Grande: https://gospel.mk/clipeoprojetoegrande
+A Nuvem: https://gospel.mk/clipeanuvem
+Ora Um Pouco Mais: https://gospel.mk/clipeoraumpoucomais
+Bastidores da Alma: https://gospel.mk/BastidoresDaAlma
+Deus Te Consola Outra Vez: https://gospel.mk/clipedeusteconsolaoutravez
+Escolhidas: https://gospel.mk/clipeescolhidas
+Palavras Líquidas: https://gospel.mk/palavrasliquidas
+El Elyon: https://gospel.mk/elelyon
+Mulher Realizada: https://gospel.mk/mulherrealizada
+Medley 3: https://gospel.mk/3pxJVCx
+Volte a Sonhar: https://gospel.mk/2IeIiIL
+O Reino: https://gospel.mk/3oUcCcI
+Criança Nota 10: https://gospel.mk/3jFxyRR
+
+================
+• SIGA A MK MUSIC NAS PLATAFORMAS DIGITAIS: http://mkmusic.mk/perfilmkmusic
+• SIGA A CANTORA ELAINE MARTINS NAS PLATAFORMAS DIGITAIS: https://gospel.mk/3DG3RZR
+
+• INSCREVA-SE NO CANAL MK MUSIC: http://gospel.mk/canalMkMusic
+• INSCREVA-SE NO CANAL DA ELAINE MARTINS: https://gospel.mk/ElaineMartinsOficial
+
+================
+• SIGA A MK MUSIC NAS REDES SOCIAIS:
+https://www.facebook.com/mkmusicoficial
+https://www.instagram.com/mkmusicbrasil
+https://www.twitter.com/MKMusicBrasil
+
+• SIGA A ELAINE MARTINS NAS REDES SOCIAIS:
+https://www.facebook.com/ElaineMartinsOficial/
+https://www.instagram.com/elainemartinsoficial/
+https://twitter.com/elainemartins1
+
+=================
+O SENHOR VAI À FRENTE 
+
+O inimigo se levantou mas o povo se ajoelhou 
+Não confiamos na força do braço 
+A nossa força vem do Senhor 
+Diante da guerra e do temor 
+Erguemos nossa voz com muito louvor 
+Pois a batalha não é nossa 
+Pertence ao nosso Senhor
+
+Marchamos, não com espadas 
+Marchamos, com louvor 
+Marchamos, não com nossa força 
+Mas com o poder do Senhor
+
+Marchamos, não com espadas 
+Marchamos, com louvor 
+Marchamos, não com nossa força 
+Mas com o poder do Senhor
+
+O Senhor vai à frente da guerra 
+Lançando o inimigo por terra 
+Ele é forte, poderoso e fiel
+Quando o povo adora vem resposta do céu
+
+
+O Senhor vai à frente da guerra 
+Lançando o inimigo por terra 
+Ele é forte, poderoso e fiel
+Quando o povo adora vem resposta do céu
+
+Marchamos, não com espadas 
+Marchamos, com louvor 
+Marchamos, não com nossa força 
+Mas com o poder do Senhor
+
+Marchamos, não com espadas 
+Marchamos, com louvor 
+Marchamos, não com nossa força 
+Mas com o poder do Senhor
+
+O louvor é espada afiada na mão de quem crê
+Enquanto a igreja adora o céu vai mover
+Não é voz de homens é clamor e adoração 
+Quando o povo adora o inimigo vai ao chão
+
+O louvor é espada afiada na mão de quem crê
+Enquanto a igreja canta o céu vai mover
+Não é voz de homens é clamor e adoração 
+Quando o povo adora o inimigo vai ao chão
+
+O Senhor vai na frente da guerra 
+Lançando o inimigo por terra 
+Ele é forte, poderoso e fiel
+Quando o povo adora vem resposta do céu
+
+O Senhor vai à frente da guerra 
+Lançando o inimigo por terra 
+Ele é forte, poderoso e fiel
+Quando o povo adora vem resposta do céu
+
+O Senhor vai à frente da guerra 
+
+Compositora: Wellyda Lima 
+
+================
+Ficha Técnica:
+
+Violão: Melk Carvalhedo 
+Teclado: Kleyton Martins 
+Guitarra: Marcio Carvalho
+Back Vocal: Cleyde Jane, Alice, Adiel Ferr, Fael Magalhaes 
+Piano: Kleyton Martins 
+Bateria: Leonardo Reis 
+Baixo: Charles Martins
+
+Produção: Melk Carvalhedo 
+Arranjo: Melk Carvalhedo 
+Eng° de Som: Edinho Cruz
+Eng° de Masterização: Luciano Vassao
+Eng° de Masterização Apple: Luciano Vassao
+Eng° de Mixagem: Edinho Cruz
+
+================
+Este é um lançamento gospel da gravadora MK Music.</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="7"/>
    </media:community>
   </media:group>
  </entry>
@@ -1245,8 +1410,8 @@ Engº de Masterização Apple: Luciano Vassao
 ===============================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="2229" average="5.00" min="1" max="5"/>
-    <media:statistics views="368760"/>
+    <media:starRating count="2247" average="5.00" min="1" max="5"/>
+    <media:statistics views="369784"/>
    </media:community>
   </media:group>
  </entry>
@@ -1359,8 +1524,8 @@ Eng° de Mixagem: Edson da Silva Cruz
 =====================================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="991" average="5.00" min="1" max="5"/>
-    <media:statistics views="51556"/>
+    <media:starRating count="994" average="5.00" min="1" max="5"/>
+    <media:statistics views="52105"/>
    </media:community>
   </media:group>
  </entry>
@@ -1477,8 +1642,8 @@ Eng° de Mixagem:  Dan Mezadri
 ============================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="1224" average="5.00" min="1" max="5"/>
-    <media:statistics views="69964"/>
+    <media:starRating count="1226" average="5.00" min="1" max="5"/>
+    <media:statistics views="70426"/>
    </media:community>
   </media:group>
  </entry>
@@ -1617,8 +1782,8 @@ Engº de Mixagem: Edson da Silva Cruz
 ===============================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="1701" average="5.00" min="1" max="5"/>
-    <media:statistics views="83780"/>
+    <media:starRating count="1707" average="5.00" min="1" max="5"/>
+    <media:statistics views="84421"/>
    </media:community>
   </media:group>
  </entry>
@@ -1755,8 +1920,8 @@ Eng° de Mixagem: Thiago da Silva Gomes
 ======================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="5047" average="5.00" min="1" max="5"/>
-    <media:statistics views="388915"/>
+    <media:starRating count="5066" average="5.00" min="1" max="5"/>
+    <media:statistics views="392708"/>
    </media:community>
   </media:group>
  </entry>
@@ -1914,140 +2079,8 @@ Eng° de Mixagem: Edson da Silva Cruz
 ================================
 Este é um lançamento gospel da gravadora MK Music.</media:description>
    <media:community>
-    <media:starRating count="1183" average="5.00" min="1" max="5"/>
-    <media:statistics views="63696"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:2RnFZaHMEhg</id>
-  <yt:videoId>2RnFZaHMEhg</yt:videoId>
-  <yt:channelId>UCbVwJCxsVbmaP1PFmbGQDeQ</yt:channelId>
-  <title>Delino Marçal e Marcelo Markes - Estou Em Tua Presença (Ao Vivo) (Clipe Oficial MK Music)</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=2RnFZaHMEhg"/>
-  <author>
-   <name>MK MUSIC</name>
-   <uri>https://www.youtube.com/channel/UCbVwJCxsVbmaP1PFmbGQDeQ</uri>
-  </author>
-  <published>2026-10-20T13:00:08+00:00</published>
-  <updated>2026-11-01T12:35:02+00:00</updated>
-  <media:group>
-   <media:title>Delino Marçal e Marcelo Markes - Estou Em Tua Presença (Ao Vivo) (Clipe Oficial MK Music)</media:title>
-   <media:content url="https://www.youtube.com/v/2RnFZaHMEhg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/2RnFZaHMEhg/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Clipe Oficial da música &quot;Estou Em Tua Presença (Ao Vivo)&quot;, novo single de Delino Marçal com Marcelo Markes, disponível em todas as plataformas digitais. 
-
-OUÇA NAS PLATAFORMAS DIGITAIS: https://mkmusic.ffm.to/estouemtuapresencaaovivo
-
-#DelinoMarçal #MarceloMarkes #EstouEmTuaPresença #Lançamento #ClipeOficial
-=============================
-• ACESSE A PLAYLIST COMPLETA DO DELINO MARÇAL: https://gospel.mk/playlistclipesdelinomarçal
-
-• SIGA A MK MUSIC NAS PLATAFORMAS DIGITAIS: http://mkmusic.mk/perfilmkmusic
-• SIGA O DELINO MARÇAL NAS PLATAFORMAS DIGITAIS: https://gospel.mk/delinomarcal
-
-• INSCREVA-SE NO CANAL MK MUSIC: https://gospel.mk/canalMKMusic
-• INSCREVA-SE NO CANAL DO DELINO MARÇAL: https://gospel.mk/2TTxRvi
-
-• ASSISTA A OUTROS LANÇAMENTOS DO DELINO MARÇAL: 
-Deus Não Te Abandona: https://gospel.mk/clipedeusnaoteabandona
-Nome Sobre Todo Nome: https://gospel.mk/clipenomesobretodonome
-Deus e o Fogo: https://gospel.mk/clipedeuseofogo
-Melhor Amigo: https://gospel.mk/clipemelhoramigo
-Há Um Vazio: https://gospel.mk/clipehaumvazio
-Você Não Imagina: https://gospel.mk/vocenaoimagina
-
-=============================
-• SIGA A MK MUSIC NAS REDES SOCIAIS:
-https://www.facebook.com/mkmusicoficial
-https://www.instagram.com/mkmusicbrasil
-https://www.twitter.com/MKMusicBrasil
-
-• SIGA O DELINO MARÇAL NAS REDES SOCIAIS:
-https://www.facebook.com/delinomarcal
-https://www.instagram.com/delinomarcal/
-https://twitter.com/delinomarcal
-
-================================
-ESTOU EM TUA PRESENÇA 
-
-Algo acontece quando estou em Tua presença
-Não dá para explicar quando estou em Tua presença
-É inevitável levantar as mãos
-Dobrar os joelhos em adoração
-Quando estou em Tua presença
-
-Não é só de arrepios ou emoção
-É um fogo queimando no meu coração
-Quando estou em Tua presença
-
-E quando estou lá não quero saber
-De outra coisa de outro lugar
-Tua presença é tudo o que eu mais quero
-
-E quando estou lá não quero saber
-De outra coisa de outro lugar
-Tua presença é tudo o que eu mais quero
-
-Não é só de arrepios ou emoção
-É um fogo queimando no meu coração
-Quando estou em Tua presença
-
-E quando estou lá não quero saber
-De outra coisa de outro lugar
-Tua presença é tudo o que eu mais quero
-
-E quando estou lá não quero saber
-De outra coisa de outro lugar
-Tua presença é tudo o que eu mais quero
-
-Tua presença é tudo o que eu mais quero
-
-Oooohhhhh Oooohhhhh Oooohhhhh
-Oooohhhhh Oooohhhhh Oooohhhhh 
-
-Tua presença é tudo o que eu mais quero
-Tua presença é tudo o que eu mais quero
-Tua presença é tudo o que eu mais quero
-Tua presença é tudo o que eu mais quero
-
-E quando estou lá não quero saber
-De outra coisa de outro lugar
-Tua presença é tudo o que eu mais quero
-
-E quando estou lá não quero saber
-De outra coisa de outro lugar
-Tua presença é tudo o que eu mais quero
-Tua presença é tudo o que eu mais quero
-
-Algo acontece quando estou em Tua presença
-
-Compositor: Delino Marçal 
-
-================================
-FICHA TÉNICA
-
-Teclado: Weslei Santos 
-Baixo: Dedy Coutinho 
-Violão: Weslei Santos 
-Guitarra: Weslei Santos 
-Bateria: Baby Batera 
-Guitarra: Locas
-Piano: Weslei Santos 
-
-Produção e Arranjo: Weslei Santos 
-Engº de Som: Edson da Silva Cruz 
-Engº de Masterização: Luciano Verotti Adorno Vassão 
-Engº de Mixagem: Edson da Silva Cruz
-
-Produção de vídeo: New Wave Filmes
-Direção de vídeo: Glenio Jr. e Lucas Jales
-
-============================
-Este é um lançamento gospel da gravadora MK Music.</media:description>
-   <media:community>
-    <media:starRating count="1537" average="5.00" min="1" max="5"/>
-    <media:statistics views="104677"/>
+    <media:starRating count="1193" average="5.00" min="1" max="5"/>
+    <media:statistics views="64106"/>
    </media:community>
   </media:group>
  </entry>
