@@ -11,6 +11,69 @@
  </author>
  <published>2021-10-13T07:10:08+00:00</published>
  <entry>
+  <id>yt:video:EK5osTfxM8A</id>
+  <yt:videoId>EK5osTfxM8A</yt:videoId>
+  <yt:channelId>UC_Fk7hHbl7vv_7K8tYqJd5A</yt:channelId>
+  <title>SERÁ QUE O CLAUDE DESCOBRIU O PLANETA 9?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=EK5osTfxM8A"/>
+  <author>
+   <name>SpaceToday</name>
+   <uri>https://www.youtube.com/channel/UC_Fk7hHbl7vv_7K8tYqJd5A</uri>
+  </author>
+  <published>2026-12-09T02:32:30+00:00</published>
+  <updated>2026-12-09T02:32:30+00:00</updated>
+  <media:group>
+   <media:title>SERÁ QUE O CLAUDE DESCOBRIU O PLANETA 9?</media:title>
+   <media:content url="https://www.youtube.com/v/EK5osTfxM8A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/EK5osTfxM8A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>QUER PRODUTOS 3D SENSACIONAIS, EXCLUSIVOS, ORIGINAIS, E COM TEMÁTICA ESPACIAL PARA PRESENTEAR, ENFEITAR E EMBELEZAR A SUA CASA? ACESSE AGORA, EVOMATRIZ 3D, A PARCERIA DO SPACE TODAY COM A IMPRESSÃO 3D!!!
+
+https://evomatriz3d.com/
+
+SIGA O INSTAGRAM DA EVOMATRIZ3D:
+
+https://www.instagram.com/evomatriz3d/
+
+Um mundo desconhecido pode estar escondido em fotografias que já estão disponíveis na internet? Neste vídeo, investigamos como a inteligência artificial ajudou a encontrar um candidato a planeta anão nos arquivos de telescópios.
+
+Tudo começou com um desafio ao Claude: procurar o hipotético Planeta Nove. Segundo o relato de Nolan Koblischke, doutorando em astrofísica na Universidade de Toronto, em menos de cinco horas surgiu um candidato a planeta anão. O Planeta Nove não foi encontrado, mas outro objeto chamou a atenção.
+
+Você vai entender como funciona uma investigação desse tipo: da pergunta inicial à escolha dos dados, passando pela metodologia, pelos resultados e pelas verificações necessárias para sustentar uma descoberta.
+
+A busca utilizou imagens do TESS, missão da NASA desenvolvida para detectar planetas ao redor de outras estrelas. Suas sequências de observações também permitem investigar corpos do nosso Sistema Solar. Um telescópio pode, assim, contribuir para perguntas diferentes daquelas que motivaram sua construção.
+
+A técnica central é o deslocamento e empilhamento, conhecido como shift and stack. Imagine fotografias de uma pessoa caminhando numa rua escura. Se apenas somarmos as imagens, sua figura ficará espalhada. Se deslocarmos cada fotografia para manter a pessoa na mesma posição, sua imagem será reforçada.
+
+Na astronomia, esse procedimento ajuda a revelar objetos fracos. O processamento reduz a contribuição do fundo e combina as imagens seguindo trajetórias possíveis. Quando o caminho testado corresponde ao movimento de um objeto real, sua luz pode se destacar.
+
+Mas existe um problema: testar muitas possibilidades também pode produzir coincidências. Resíduos de estrelas e ruídos podem parecer sinais interessantes. Por isso, encontrar um ponto luminoso não encerra a investigação. É preciso demonstrar que ele reaparece nas posições esperadas.
+
+No caso relatado, uma imagem do Subaru mostrou o candidato onde a órbita previa, embora não tivesse participado desse cálculo. A estimativa apresentada foi de 700 a 900 quilômetros de diâmetro, dependendo da refletividade da superfície.
+
+A história ganhou outra dimensão quando uma equipe do MIT encontrou o mesmo objeto independentemente, identificado como TESS TNO-2. Seu estudo examinou imagens entre 2018 e 2026 e identificou onze novos objetos transnetunianos, recuperados também em arquivos de telescópios terrestres. Outros oito sinais permaneceram como candidatos sem confirmação independente segura.
+
+O estudo também recuperou 314 objetos já conhecidos, permitindo avaliar o desempenho da busca. Ao reunir observações das duas investigações, os pesquisadores melhoraram a precisão do ajuste orbital do objeto em aproximadamente quatro vezes, segundo Koblischke.
+
+Vamos discutir uma diferença fundamental: confirmar a existência de um corpo não significa conhecer todas as suas características. A expressão “candidato a planeta anão” preserva as incertezas sobre sua classificação. O brilho depende tanto do tamanho quanto da capacidade de refletir luz; por isso, ele não funciona como uma régua direta.
+
+O vídeo também aborda os próximos passos: aprofundar a caracterização física, melhorar as observações e investigar sinais ainda inconclusivos. Na análise do papel da IA discutimos por que velocidade e autonomia precisam ser avaliadas junto com a qualidade das evidências.
+
+Qual mistério do Universo você investigaria com inteligência artificial? Conte nos comentários, inscreva-se no canal e compartilhe este vídeo com quem gosta de astronomia!
+
+REFERÊNCIAS BIBLIOGRÁFICAS
+
+KOBLISCHKE, Nolan. [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data). Anthropic, 8 dez. 2026.
+
+HAN, Te et al. [Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS](https://arxiv.org/abs/2611.18452). arXiv, 2026.
+
+#Astronomia #InteligenciaArtificial #PlanetaAnao #Claude #SistemaSolar #Ciencia #Astrofisica #TESS #ExploracaoEspacial</media:description>
+   <media:community>
+    <media:starRating count="129" average="5.00" min="1" max="5"/>
+    <media:statistics views="548"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:ehWp_2ikwYw</id>
   <yt:videoId>ehWp_2ikwYw</yt:videoId>
   <yt:channelId>UC_Fk7hHbl7vv_7K8tYqJd5A</yt:channelId>
@@ -60,8 +123,8 @@ https://arxiv.org/abs/2610.07065
 
 #SpaceToday #Astronomia #Tecnossinaturas #SETI #EsferaDeDyson #VidaExtraterrestre #Exoplanetas #Radioastronomia</media:description>
    <media:community>
-    <media:starRating count="7153" average="5.00" min="1" max="5"/>
-    <media:statistics views="201600"/>
+    <media:starRating count="7737" average="5.00" min="1" max="5"/>
+    <media:statistics views="219629"/>
    </media:community>
   </media:group>
  </entry>
@@ -106,8 +169,8 @@ Wang, C., Mitchell, R. N., Murphy, J. B., Peng, P., &amp; Spencer, C. J. (2021).
 
 #Gondwana #Pangeia #Supercontinente #Megacontinente #Geologia #TectonicaDePlacas #Amasia #PlanetaTerra #HistoriaDaTerra #DivulgacaoCientifica #Ciencia</media:description>
    <media:community>
-    <media:starRating count="1873" average="5.00" min="1" max="5"/>
-    <media:statistics views="37085"/>
+    <media:starRating count="1923" average="5.00" min="1" max="5"/>
+    <media:statistics views="38071"/>
    </media:community>
   </media:group>
  </entry>
@@ -122,7 +185,7 @@ Wang, C., Mitchell, R. N., Murphy, J. B., Peng, P., &amp; Spencer, C. J. (2021).
    <uri>https://www.youtube.com/channel/UC_Fk7hHbl7vv_7K8tYqJd5A</uri>
   </author>
   <published>2026-12-04T20:28:39+00:00</published>
-  <updated>2026-12-05T14:36:40+00:00</updated>
+  <updated>2026-12-07T22:52:49+00:00</updated>
   <media:group>
    <media:title>ENCONTRADAS NO ASTEROIDE BENNU PISTAS DE COMO A VIDA PODE TER COMEÇADO!!!</media:title>
    <media:content url="https://www.youtube.com/v/K8btLHOn4fA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -153,8 +216,8 @@ Referência: Phys.org — “Phosphorus compounds in Bennu samples hint at how o
 
 #Bennu #OrigemDaVida #Fósforo #OSIRISREx #NASA #AsteroideBennu #Astrobiologia #QuímicaPrebiótica #Astronomia #Ciência #ExploraçãoEspacial</media:description>
    <media:community>
-    <media:starRating count="1578" average="5.00" min="1" max="5"/>
-    <media:statistics views="39132"/>
+    <media:starRating count="1595" average="5.00" min="1" max="5"/>
+    <media:statistics views="40081"/>
    </media:community>
   </media:group>
  </entry>
@@ -197,8 +260,8 @@ Para quem pensa em explorar a Lua, esse teto faz diferença. Ele poderia protege
 
 #Lua #TubosDeLava #ExploraçãoLunar #NASA #MissãoGRAIL #CiênciaPlanetária #SpaceToday</media:description>
    <media:community>
-    <media:starRating count="2231" average="5.00" min="1" max="5"/>
-    <media:statistics views="45886"/>
+    <media:starRating count="2253" average="5.00" min="1" max="5"/>
+    <media:statistics views="46248"/>
    </media:community>
   </media:group>
  </entry>
@@ -248,8 +311,8 @@ https://www.reuters.com/business/media-telecom/china-tested-new-space-weapon-orb
 
 #SpaceToday #China #EstadosUnidos #Rússia #GuerraEspacial #ÓrbitaBaixa #Satélites #MilitarizaçãoDoEspaço</media:description>
    <media:community>
-    <media:starRating count="6273" average="5.00" min="1" max="5"/>
-    <media:statistics views="171836"/>
+    <media:starRating count="6289" average="5.00" min="1" max="5"/>
+    <media:statistics views="172502"/>
    </media:community>
   </media:group>
  </entry>
@@ -293,8 +356,8 @@ Neste vídeo, seguimos essa pista da parede do Grand Canyon até o interior da T
 
 #GrandeDiscordância #GrandCanyon #Geologia #HistóriaDaTerra #MantoTerrestre #TerraBolaDeNeve #DivulgaçãoCientífica</media:description>
    <media:community>
-    <media:starRating count="3591" average="5.00" min="1" max="5"/>
-    <media:statistics views="89572"/>
+    <media:starRating count="3597" average="5.00" min="1" max="5"/>
+    <media:statistics views="89773"/>
    </media:community>
   </media:group>
  </entry>
@@ -356,8 +419,8 @@ Karambelkar, V.; De, K.; Temmink, K. D.; Metzger, B. D.; Blagorodnova, N. et al.
 
 #astronomia #astrofisica #estrelas #andromeda #jameswebb #universo #ciencia #espaco #envelopecomum #novavermelhaluminosa #divulgacaocientifica</media:description>
    <media:community>
-    <media:starRating count="2428" average="5.00" min="1" max="5"/>
-    <media:statistics views="65362"/>
+    <media:starRating count="2437" average="5.00" min="1" max="5"/>
+    <media:statistics views="65571"/>
    </media:community>
   </media:group>
  </entry>
@@ -419,8 +482,8 @@ Hubbard, J. A.; Bradley, K. (2026). M5 earthquake breaks windows at LAX: another
 
 #Terremoto #LosAngeles #Sismologia #Geologia #FalhaGeologica #SanAndreas #Califórnia #LAX #PlacasTectonicas #Ciencia #DivulgacaoCientifica #Sismo</media:description>
    <media:community>
-    <media:starRating count="3559" average="5.00" min="1" max="5"/>
-    <media:statistics views="80280"/>
+    <media:starRating count="3560" average="5.00" min="1" max="5"/>
+    <media:statistics views="80327"/>
    </media:community>
   </media:group>
  </entry>
@@ -462,8 +525,8 @@ https://arxiv.org/abs/2611.34924
 
 #GravidadeQuântica #InteligênciaArtificial #BuracosNegros #RelatividadeGeral #StephenHawking #Einstein #SpaceToday</media:description>
    <media:community>
-    <media:starRating count="5568" average="5.00" min="1" max="5"/>
-    <media:statistics views="191084"/>
+    <media:starRating count="5583" average="5.00" min="1" max="5"/>
+    <media:statistics views="191513"/>
    </media:community>
   </media:group>
  </entry>
@@ -509,8 +572,8 @@ Agência Espacial Europeia (ESA), 25 de novembro de 2026. [Hera reveals stadium-
 
 #SpaceToday #MissãoHera #DART #Dimorphos #Didymos #DefesaPlanetária #Asteroides #ESA #NASA #Astronomia</media:description>
    <media:community>
-    <media:starRating count="3869" average="5.00" min="1" max="5"/>
-    <media:statistics views="161193"/>
+    <media:starRating count="3871" average="5.00" min="1" max="5"/>
+    <media:statistics views="161253"/>
    </media:community>
   </media:group>
  </entry>
@@ -560,8 +623,8 @@ https://www.iflscience.com/fcc-approves-musks-plan-for-a-million-satellites-as-e
 
 #Starmind #ElonMusk #SpaceX #Astronomia #InteligenciaArtificial #Satelites #SpaceToday #Ciencia #Tecnologia #LixoEspacial #SindromeDeKessler #PoluicaoLuminosa #Universo #ExploracaoEspacial #Starlink</media:description>
    <media:community>
-    <media:starRating count="3028" average="5.00" min="1" max="5"/>
-    <media:statistics views="91500"/>
+    <media:starRating count="3034" average="5.00" min="1" max="5"/>
+    <media:statistics views="91659"/>
    </media:community>
   </media:group>
  </entry>
@@ -600,8 +663,8 @@ Wolf, J. et al. (2026). Euclid: Discovery of a quasar at z = 8.13 hosting a 360-
 
 #SpaceToday #Astronomia #BuracosNegros #Quasar #Euclid #JamesWebb #UniversoPrimordial #Cosmologia</media:description>
    <media:community>
-    <media:starRating count="1233" average="5.00" min="1" max="5"/>
-    <media:statistics views="25610"/>
+    <media:starRating count="1234" average="5.00" min="1" max="5"/>
+    <media:statistics views="25621"/>
    </media:community>
   </media:group>
  </entry>
@@ -651,8 +714,8 @@ Na sua opinião, existe outro planeta esperando para ser encontrado além de Net
 
 #Astronomia #SistemaSolar #PlanetaX2 #PlanetaNove #Espaço</media:description>
    <media:community>
-    <media:starRating count="3944" average="5.00" min="1" max="5"/>
-    <media:statistics views="93820"/>
+    <media:starRating count="3945" average="5.00" min="1" max="5"/>
+    <media:statistics views="93894"/>
    </media:community>
   </media:group>
  </entry>
@@ -697,50 +760,8 @@ https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-th
 
 Imagens: ESA/Euclid/Euclid Consortium/NASA, processamento por J.-C. Cuillandre e E. Bertin. Licença CC BY-SA 3.0 IGO.</media:description>
    <media:community>
-    <media:starRating count="2173" average="5.00" min="1" max="5"/>
-    <media:statistics views="47622"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:zLIVBhxJhtM</id>
-  <yt:videoId>zLIVBhxJhtM</yt:videoId>
-  <yt:channelId>UC_Fk7hHbl7vv_7K8tYqJd5A</yt:channelId>
-  <title>SPACEX FAZ HISTÓRIA DE NOVO NO VOO 15 DO STARSHIP E NAVE É CAPTURADA PELA PRIMEIRA VEZ!!!</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=zLIVBhxJhtM"/>
-  <author>
-   <name>SpaceToday</name>
-   <uri>https://www.youtube.com/channel/UC_Fk7hHbl7vv_7K8tYqJd5A</uri>
-  </author>
-  <published>2026-11-17T15:30:31+00:00</published>
-  <updated>2026-11-20T22:03:01+00:00</updated>
-  <media:group>
-   <media:title>SPACEX FAZ HISTÓRIA DE NOVO NO VOO 15 DO STARSHIP E NAVE É CAPTURADA PELA PRIMEIRA VEZ!!!</media:title>
-   <media:content url="https://www.youtube.com/v/zLIVBhxJhtM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/zLIVBhxJhtM/hqdefault.jpg" width="480" height="360"/>
-   <media:description>VEM AÍ A TERCEIRA EDIÇÃO SPACE TODAY EXPERIENCE EM BRASÍLIA, DE 19 A 22 DE NOVEMBRO DE 2026!!! RETIRE AGORA NO SYMPLA O SEU INGRESSO !!! É TOTALMENTE GRÁTIS!!! VEJO VOCÊS POR LÁ!!!
-
-https://www.sympla.com.br/evento/space-today-experience-3-edicao/3638705?share_id=copiarlink
-
-
-A Starship saiu debaixo das nuvens de barriga para baixo. A poucos segundos do fim do Voo 15, a nave de cerca de 52 metros ainda precisava acender os motores, girar 90 graus e frear a queda para que dois encaixes encontrassem os braços da torre. Quase um dia antes, ela havia decolado daquele mesmo lugar, em Starbase, no Texas. Nesse intervalo, deu cerca de 14 voltas na Terra. Como é que você volta da órbita e acerta o espaço entre dois braços de aço?
-
-A SpaceX pretendia capturar os dois estágios do foguete com a mesma torre. Em 13 de novembro de 2026, os 33 motores Raptor do Super Heavy tiraram o conjunto do chão. Pouco mais de dois minutos depois, a Ship 42 acendeu seus próprios motores durante a separação a quente e seguiu rumo ao espaço. O Super Heavy tentou voltar, mas a queima de retorno terminou cedo por falta de margem de combustível. O sistema de navegação abortou a aproximação e desviou o propulsor para o Golfo do México, onde ele chegou a pairar brevemente antes de explodir após o acionamento do sistema de terminação de voo. O desvio encerrou a tentativa de dupla captura e deixou a torre disponível para receber a nave.
-
-Enquanto isso, a Ship 42 religou um Raptor para entrar em órbita e liberou 26 satélites Starlink V3. Três levavam câmeras para observar de fora o escudo térmico da nave que acabara de soltá-los. As imagens, combinadas com o rastreamento do solo, ajudaram a equipe a avaliar se as placas estavam em condições de enfrentar uma reentrada com passagem sobre terra. Ao longo do voo, a SpaceX tinha a opção de antecipar o retorno e direcionar a nave para o oceano. A volta ao Texas recebeu sinal verde na última checagem.
-
-Depois de mais de 21 horas de voo, um único Raptor acendeu por cerca de dez segundos para colocar a Starship em trajetória de reentrada. Sobre o Pacífico, o ar comprimido à frente da nave atingiu temperaturas tão altas que formou o plasma luminoso visto na transmissão. Protegida pelo escudo térmico, a Ship 42 cruzou o norte do México em velocidade hipersônica, fez uma curva sobre o Golfo do México e ajustou a aproximação com suas quatro aletas. Foi assim que uma nave vinda da órbita chegou, deitada, às nuvens sobre a costa do Texas.
-
-E aí voltamos à imagem do começo. Três Raptors acenderam. A nave girou para a vertical e se deslocou de lado para alinhar os encaixes logo abaixo das aletas dianteiras. De três motores, passou a dois. Depois, a um. Cerca de 18 segundos após o início da frenagem final, os braços da torre sustentavam a Ship 42. Em 14 de novembro, cerca de 22 horas e meia após a decolagem, a SpaceX realizou a primeira captura em pleno ar, pelos braços de uma torre, de um segundo estágio de foguete no retorno da órbita.
-
-O que mais me interessa é o plano seguinte. Com a nave suspensa, a equipe pôde examinar de perto o escudo, os encaixes e os motores que acabaram de voltar do espaço. Essa inspeção ajuda a responder à pergunta que vai definir o futuro da Starship. Quanto trabalho dá para colocar uma nave dessas de volta em voo? Essa resposta importa para a frequência dos lançamentos e para o programa Artemis, já que a variante lunar da Starship depende de várias decolagens para abastecê-la em órbita terrestre.
-
-No vídeo, eu reconstruo o Voo 15 da decolagem à captura. A gente passa pelo clarão verde no Super Heavy, pela física da reentrada e pelos segundos em que a torre assume o peso da nave. Me conta nos comentários qual será o passo mais difícil daqui para a frente. Capturar os dois estágios no mesmo voo, relançar uma nave capturada ou transferir propelente em órbita?
-
-Cerca de **3.600 caracteres**, com base no roteiro do Voo 15. Roteiro_Space_Today_Starship_Vo…</media:description>
-   <media:community>
-    <media:starRating count="2720" average="5.00" min="1" max="5"/>
-    <media:statistics views="59302"/>
+    <media:starRating count="2176" average="5.00" min="1" max="5"/>
+    <media:statistics views="47672"/>
    </media:community>
   </media:group>
  </entry>
