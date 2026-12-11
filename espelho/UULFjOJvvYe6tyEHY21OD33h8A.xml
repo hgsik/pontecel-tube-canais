@@ -20,8 +20,8 @@
    <name>TV Cultura</name>
    <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
   </author>
-  <published>2026-12-10T00:08:52+00:00</published>
-  <updated>2026-12-10T02:31:43+00:00</updated>
+  <published>2026-12-10T23:00:11+00:00</published>
+  <updated>2026-12-10T23:55:28+00:00</updated>
   <media:group>
    <media:title>ARENA DOS SABERES | Bruno Dubeux, Grace Gianoukas e Daniel Funes | 10/12/2026</media:title>
    <media:content url="https://www.youtube.com/v/v9XKAGivczk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -69,33 +69,35 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="2" average="5.00" min="1" max="5"/>
-    <media:statistics views="1"/>
+    <media:starRating count="23" average="5.00" min="1" max="5"/>
+    <media:statistics views="117"/>
    </media:community>
   </media:group>
  </entry>
  <entry>
-  <id>yt:video:i7h06tWf3ME</id>
-  <yt:videoId>i7h06tWf3ME</yt:videoId>
+  <id>yt:video:bBVv2zvtjSw</id>
+  <yt:videoId>bBVv2zvtjSw</yt:videoId>
   <yt:channelId>UCjOJvvYe6tyEHY21OD33h8A</yt:channelId>
-  <title>BEM BRASIL | Marcelo Jeneci canta &quot;Fome de Metal&quot;, &quot;Pra Sonhar&quot; e &quot;Marginal Tietê&quot; no Bem Brasil</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=i7h06tWf3ME"/>
+  <title>BEM BRASIL | MARCELO JENECI APRESENTA &quot;AMADO&quot;, &quot;POR QUE NÓS&quot; E &quot;HORTELÃ&quot;</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=bBVv2zvtjSw"/>
   <author>
    <name>TV Cultura</name>
    <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
   </author>
-  <published>2026-12-09T21:21:54+00:00</published>
-  <updated>2026-12-09T22:30:06+00:00</updated>
+  <published>2026-12-10T19:56:54+00:00</published>
+  <updated>2026-12-10T20:19:01+00:00</updated>
   <media:group>
-   <media:title>BEM BRASIL | Marcelo Jeneci canta &quot;Fome de Metal&quot;, &quot;Pra Sonhar&quot; e &quot;Marginal Tietê&quot; no Bem Brasil</media:title>
-   <media:content url="https://www.youtube.com/v/i7h06tWf3ME?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/i7h06tWf3ME/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Marcelo Jeneci participa do Bem Brasil e apresenta ao vivo as músicas &quot;Fome de Metal&quot;, &quot;Pra Sonhar&quot; e &quot;Marginal Tietê&quot; na TV Cultura.
+   <media:title>BEM BRASIL | MARCELO JENECI APRESENTA &quot;AMADO&quot;, &quot;POR QUE NÓS&quot; E &quot;HORTELÃ&quot;</media:title>
+   <media:content url="https://www.youtube.com/v/bBVv2zvtjSw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/bBVv2zvtjSw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Marcelo Jeneci participa do Bem Brasil e apresenta ao vivo as músicas &quot;Amado&quot;, &quot;Por Que Nós&quot; e &quot;Hortelã&quot; na TV Cultura.
 
-Com apresentação de [Inserir nome do apresentador(a), ex: Wandi Doratiotto], o programa recebe o cantor, compositor e multi-instrumentista Marcelo Jeneci em uma apresentação especial dedicada à música brasileira contemporânea. No repertório, o artista interpreta canções marcantes de sua trajetória, incluindo &quot;Pra Sonhar&quot;, &quot;Fome de Metal&quot; e &quot;Marginal Tietê&quot;.
+Com apresentação de Wandi Doratiotto e Roberta Martinelli, o programa recebe o cantor, compositor e multi-instrumentista Marcelo Jeneci em uma apresentação especial dedicada à música brasileira contemporânea. 
+
+No repertório, o artista interpreta canções marcantes de sua trajetória, incluindo &quot;Amado&quot;, &quot;Por Que Nós&quot; e &quot;Hortelã&quot;.
 
 Exibido originalmente em 06/12/2026.
-O Bem Brasil vai ao ar na TV Cultura [Inserir dia e horário, ex: aos domingos, às 11h].
+O Bem Brasil vai ao ar na TV Cultura aos domingos, ao meio-dia.
 
 Este é um canal oficial do ecossistema TV Cultura no YouTube. Inscreva-se e ative as notificações para acompanhar nossos programas, entrevistas, debates, produções infantis, música e jornalismo com a qualidade e a credibilidade da comunicação pública.
 
@@ -127,8 +129,129 @@ Apple App Store: https://apps.apple.com/br/app/cultura-play/id6444855476
 
 #BemBrasil #MarceloJeneci #MúsicaBrasileira #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="19" average="5.00" min="1" max="5"/>
-    <media:statistics views="568"/>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="264"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:PysuMu44l1A</id>
+  <yt:videoId>PysuMu44l1A</yt:videoId>
+  <yt:channelId>UCjOJvvYe6tyEHY21OD33h8A</yt:channelId>
+  <title>ADOREI SABER | Áreas precárias na Grande SP | 10/12/2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=PysuMu44l1A"/>
+  <author>
+   <name>TV Cultura</name>
+   <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
+  </author>
+  <published>2026-12-10T15:45:28+00:00</published>
+  <updated>2026-12-10T15:45:29+00:00</updated>
+  <media:group>
+   <media:title>ADOREI SABER | Áreas precárias na Grande SP | 10/12/2026</media:title>
+   <media:content url="https://www.youtube.com/v/PysuMu44l1A?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/PysuMu44l1A/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Como vivem os quase 22 milhões de habitantes da Região Metropolitana de São Paulo? Um estudo do pesquisador Eduardo Marques, do Centro de Estudos da Metrópole (CEM), utilizou dados do Censo 2022 e imagens de satélite para mapear as condições de vida da população e identificar áreas mais vulneráveis.
+
+A pesquisa revelou que mais de 3 milhões de pessoas vivem em regiões precárias. A diferença de renda também chama atenção: enquanto em áreas com boa infraestrutura o rendimento médio é de cerca de R$ 5 mil, nas regiões precárias a renda média por pessoa fica em torno de R$ 1,7 mil.
+
+Além de dimensionar as desigualdades, estudos como esse ajudam a identificar problemas de infraestrutura, renda e acesso a serviços, oferecendo informações para a elaboração de políticas públicas mais eficazes. A pesquisa é destaque no Adorei Saber, nova série da TV Cultura em parceria com a FAPESP e apresentada por Ana Bonassa e Laura Marise. Os episódios inéditos vão ao ar nos intervalos da TV Cultura às quartas, quintas e sextas-feiras, com reprises aos sábados, segundas e terças-feiras.
+
+#AdoreiSaber #TVCultura #SomosCultura #Ciência
+
+Este é um canal oficial do ecossistema TV Cultura no YouTube.
+
+Inscreva-se e ative as notificações para acompanhar nossos programas, entrevistas, debates, produções infantis, música e jornalismo com a qualidade e a credibilidade da comunicação pública.
+
+Assista à nossa programação completa na TV aberta, pelo nosso site e no aplicativo gratuito Cultura Play.
+
+▶️ Assista no Cultura Play gratuitamente:
+
+• Pelo site: https://culturaplay.tvcultura.com.br/
+
+• Google Play Store: https://play.google.com/store/apps/details?id=br.com.tvcultura.culturaplay
+
+• Apple App Store: https://apps.apple.com/br/app/cultura-play/id6444855476
+
+🌐 Acesse o portal: https://tvcultura.com.br/
+
+📲 Siga as redes sociais oficiais deste programa:
+
+• Instagram: https://instagram.com/tvcultura
+
+• TikTok: https://tiktok.com/@tvcultura
+
+• X (Twitter): https://x.com/tvcultura
+
+• Facebook: https://facebook.com/tvcultura
+
+• Threads: https://www.threads.com/@tvcultura
+
+• LinkedIn: https://br.linkedin.com/company/tv-cultura
+
+#TVCultura #SomosCultura</media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="542"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:i7h06tWf3ME</id>
+  <yt:videoId>i7h06tWf3ME</yt:videoId>
+  <yt:channelId>UCjOJvvYe6tyEHY21OD33h8A</yt:channelId>
+  <title>BEM BRASIL | Marcelo Jeneci canta &quot;Fome de Metal&quot;, &quot;Pra Sonhar&quot; e &quot;Marginal Tietê&quot; no Bem Brasil</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=i7h06tWf3ME"/>
+  <author>
+   <name>TV Cultura</name>
+   <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
+  </author>
+  <published>2026-12-09T21:21:54+00:00</published>
+  <updated>2026-12-10T19:58:05+00:00</updated>
+  <media:group>
+   <media:title>BEM BRASIL | Marcelo Jeneci canta &quot;Fome de Metal&quot;, &quot;Pra Sonhar&quot; e &quot;Marginal Tietê&quot; no Bem Brasil</media:title>
+   <media:content url="https://www.youtube.com/v/i7h06tWf3ME?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/i7h06tWf3ME/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Marcelo Jeneci participa do Bem Brasil e apresenta ao vivo as músicas &quot;Fome de Metal&quot;, &quot;Pra Sonhar&quot; e &quot;Marginal Tietê&quot; na TV Cultura.
+
+Com apresentação de Wandi Doratiotto e Roberta Martinelli, o programa recebe o cantor, compositor e multi-instrumentista Marcelo Jeneci em uma apresentação especial dedicada à música brasileira contemporânea.
+
+No repertório, o artista interpreta canções marcantes de sua trajetória, incluindo &quot;Pra Sonhar&quot;, &quot;Fome de Metal&quot; e &quot;Marginal Tietê&quot;.
+
+Exibido originalmente em 06/12/2026.
+O Bem Brasil vai ao ar na TV Cultura aos domigos, ao meio-dia.
+
+Este é um canal oficial do ecossistema TV Cultura no YouTube. Inscreva-se e ative as notificações para acompanhar nossos programas, entrevistas, debates, produções infantis, música e jornalismo com a qualidade e a credibilidade da comunicação pública.
+
+Assista à nossa programação completa na TV aberta, pelo nosso site e no aplicativo gratuito Cultura Play, disponível para celular, tablet e Smart TV.
+
+▶️ Assista no Cultura Play gratuitamente:
+
+Pelo site: https://culturaplay.tvcultura.com.br/
+
+Google Play Store: https://play.google.com/store/apps/details?id=br.com.tvcultura.culturaplay
+
+Apple App Store: https://apps.apple.com/br/app/cultura-play/id6444855476
+
+🌐 Acesse o portal: https://tvcultura.com.br/
+
+📲 Siga as redes sociais oficiais deste programa:
+
+• Instagram: https://instagram.com/tvcultura
+
+• TikTok: https://tiktok.com/@tvcultura
+
+• X (Twitter): https://x.com/tvcultura
+
+• Facebook: https://facebook.com/tvcultura
+
+• Threads: https://www.threads.com/@tvcultura
+
+• LinkedIn: https://br.linkedin.com/company/tv-cultura
+
+#BemBrasil #MarceloJeneci #MúsicaBrasileira #TVCultura #SomosCultura</media:description>
+   <media:community>
+    <media:starRating count="23" average="5.00" min="1" max="5"/>
+    <media:statistics views="767"/>
    </media:community>
   </media:group>
  </entry>
@@ -143,7 +266,7 @@ Apple App Store: https://apps.apple.com/br/app/cultura-play/id6444855476
    <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
   </author>
   <published>2026-12-09T19:00:29+00:00</published>
-  <updated>2026-12-09T19:00:35+00:00</updated>
+  <updated>2026-12-10T15:59:15+00:00</updated>
   <media:group>
    <media:title>VITRINE | Como as redes sociais estão transformando o mercado dos livros?</media:title>
    <media:content url="https://www.youtube.com/v/pfPIXiPZBNY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -188,8 +311,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="22" average="5.00" min="1" max="5"/>
-    <media:statistics views="817"/>
+    <media:starRating count="28" average="5.00" min="1" max="5"/>
+    <media:statistics views="1186"/>
    </media:community>
   </media:group>
  </entry>
@@ -249,8 +372,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="579"/>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="679"/>
    </media:community>
   </media:group>
  </entry>
@@ -265,12 +388,28 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
    <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
   </author>
   <published>2026-12-09T14:21:18+00:00</published>
-  <updated>2026-12-09T16:06:37+00:00</updated>
+  <updated>2026-12-10T21:54:06+00:00</updated>
   <media:group>
    <media:title>MARCELO JENECI no Bem Brasil: Show completo, ao vivo, do Sesc Itaquera - 06/12/2026</media:title>
    <media:content url="https://www.youtube.com/v/BZ0Fp_9CowE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
    <media:thumbnail url="https://i3.ytimg.com/vi/BZ0Fp_9CowE/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Este é um canal oficial do ecossistema TV Cultura no YouTube.
+   <media:description>Marcelo Jeneci celebra sua trajetória musical no Bem Brasil deste domingo (6)!
+
+Em 2010, o artista lançava “Feito pra Acabar”, seu primeiro álbum, abrindo um caminho singular na música brasileira. Mais de 15 anos depois, este show especial atravessa sua discografia e reencontra canções da memória afetiva do público.
+
+Com apresentação de Wandi Doratiotto e participação de Roberta Martinelli na interação com o público, a atração vai ao ar ao vivo, a partir do meio-dia. Você está mais do que convidado a acompanhar a apresentação deste domingo, gratuitamente, direto do Sesc Itaquera, sem necessidade de retirada de ingressos.
+
+O Bem Brasil é uma realização em parceria entre a TV Cultura e o Sesc, levando ao público apresentações musicais de grandes artistas brasileiros diretamente do palco do Sesc Itaquera.
+
+📆 Domingo, 6 de dezembro
+⏰ 12h
+▶️ Ao vivo na TV Cultura, no SescTV e nos canais da TV Cultura e do SescSP no YouTube
+🔔 Ative as notificações e não perca esse encontro especial com Marcelo Jeneci no Bem Brasil!
+
+#BemBrasil #TVCultura #SomosCultura #MarceloJeneci
+
+
+Este é um canal oficial do ecossistema TV Cultura no YouTube.
 
 Inscreva-se e ative as notificações para acompanhar nossos programas, entrevistas, debates, produções infantis, música e jornalismo com a qualidade e a credibilidade da comunicação pública.
 
@@ -302,8 +441,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="9" average="5.00" min="1" max="5"/>
-    <media:statistics views="554"/>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="623"/>
    </media:community>
   </media:group>
  </entry>
@@ -360,8 +499,8 @@ Apple App Store: https://apps.apple.com/br/app/cultura-play/id6444855476
 
 #BemBrasil #MarceloJeneci #MúsicaBrasileira #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="14" average="5.00" min="1" max="5"/>
-    <media:statistics views="1033"/>
+    <media:starRating count="17" average="5.00" min="1" max="5"/>
+    <media:statistics views="1105"/>
    </media:community>
   </media:group>
  </entry>
@@ -422,8 +561,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="242" average="5.00" min="1" max="5"/>
-    <media:statistics views="5845"/>
+    <media:starRating count="270" average="5.00" min="1" max="5"/>
+    <media:statistics views="6531"/>
    </media:community>
   </media:group>
  </entry>
@@ -487,8 +626,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="45" average="5.00" min="1" max="5"/>
-    <media:statistics views="3181"/>
+    <media:starRating count="47" average="5.00" min="1" max="5"/>
+    <media:statistics views="3317"/>
    </media:community>
   </media:group>
  </entry>
@@ -552,8 +691,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="224" average="5.00" min="1" max="5"/>
-    <media:statistics views="8232"/>
+    <media:starRating count="253" average="5.00" min="1" max="5"/>
+    <media:statistics views="9128"/>
    </media:community>
   </media:group>
  </entry>
@@ -617,8 +756,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="35" average="5.00" min="1" max="5"/>
-    <media:statistics views="2239"/>
+    <media:starRating count="38" average="5.00" min="1" max="5"/>
+    <media:statistics views="2336"/>
    </media:community>
   </media:group>
  </entry>
@@ -682,8 +821,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="90" average="5.00" min="1" max="5"/>
-    <media:statistics views="4005"/>
+    <media:starRating count="98" average="5.00" min="1" max="5"/>
+    <media:statistics views="4148"/>
    </media:community>
   </media:group>
  </entry>
@@ -717,8 +856,8 @@ Dê o play e acompanhe a terceira eliminatória!
 
 #TVCultura #SomosCultura #Prelúdio #MúsicaClássica</media:description>
    <media:community>
-    <media:starRating count="692" average="5.00" min="1" max="5"/>
-    <media:statistics views="20344"/>
+    <media:starRating count="703" average="5.00" min="1" max="5"/>
+    <media:statistics views="20814"/>
    </media:community>
   </media:group>
  </entry>
@@ -779,135 +918,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="339" average="5.00" min="1" max="5"/>
-    <media:statistics views="5694"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:n592H_njeX8</id>
-  <yt:videoId>n592H_njeX8</yt:videoId>
-  <yt:channelId>UCjOJvvYe6tyEHY21OD33h8A</yt:channelId>
-  <title>Agrocultura | Queijos finos no Paraná, uso de defensivos e El Niño no campo | 05/12/2026</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=n592H_njeX8"/>
-  <author>
-   <name>TV Cultura</name>
-   <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
-  </author>
-  <published>2026-12-05T15:30:11+00:00</published>
-  <updated>2026-12-07T13:37:25+00:00</updated>
-  <media:group>
-   <media:title>Agrocultura | Queijos finos no Paraná, uso de defensivos e El Niño no campo | 05/12/2026</media:title>
-   <media:content url="https://www.youtube.com/v/n592H_njeX8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/n592H_njeX8/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Nesta edição do Agrocultura,, você confere como um centro de pesquisa e tecnologia transformou o oeste do Paraná em uma região de excelência na produção de queijos finos, saborosos e diferenciados.
-
-O programa também destaca o crescimento no uso de defensivos agrícolas no Brasil durante o primeiro semestre, acendendo um alerta sobre os cuidados essenciais para proteger as lavouras, o meio ambiente e a saúde do consumidor. 
-
-No cenário climático, mostramos os desafios enfrentados pelo campo em novembro, considerado o período máximo do El Niño, que provoca excesso de chuvas no Sul e Sudeste e seca no Norte e Nordeste, trazendo prejuízos à produção agrícola mbora especialistas da USP indiquem que o declínio natural do fenômeno pode estar próximo de começar.
-
-Por fim, acompanhe os desdobramentos no comércio exterior: segundo maior comprador da carne de frango brasileira, a Arábia Saudita abriu uma investigação contra o produto do Brasil e de mais quatro países por suspeita de dumping nos preços.
-
-
-#Agrocultura #TVCultura #SomosCultura
-
-
-Este é um canal oficial do ecossistema TV Cultura no YouTube.
-
-Inscreva-se e ative as notificações para acompanhar nossos programas, entrevistas, debates, produções infantis, música e jornalismo com a qualidade e a credibilidade da comunicação pública.
-
-Assista à nossa programação completa na TV aberta, pelo nosso site e no aplicativo gratuito Cultura Play.
-
-▶️ Assista no Cultura Play gratuitamente:
-
-• Pelo site: https://culturaplay.tvcultura.com.br/
-
-• Google Play Store: https://play.google.com/store/apps/details?id=br.com.tvcultura.culturaplay
-
-• Apple App Store: https://apps.apple.com/br/app/cultura-play/id6444855476
-
-🌐 Acesse o portal: https://tvcultura.com.br/
-
-📲 Siga as redes sociais oficiais deste programa:
-
-• Instagram: https://instagram.com/tvcultura
-
-• TikTok: https://tiktok.com/@tvcultura
-
-• X (Twitter): https://x.com/tvcultura
-
-• Facebook: https://facebook.com/tvcultura
-
-• Threads: https://www.threads.com/@tvcultura
-
-• LinkedIn: https://br.linkedin.com/company/tv-cultura
-
-#TVCultura #SomosCultura</media:description>
-   <media:community>
-    <media:starRating count="194" average="5.00" min="1" max="5"/>
-    <media:statistics views="8353"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:EIEBAIdpptk</id>
-  <yt:videoId>EIEBAIdpptk</yt:videoId>
-  <yt:channelId>UCjOJvvYe6tyEHY21OD33h8A</yt:channelId>
-  <title>Entrelinhas: Marta Sanz, Júlio Verne e Rui Couceiro  - 232 | 04/12/26</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=EIEBAIdpptk"/>
-  <author>
-   <name>TV Cultura</name>
-   <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
-  </author>
-  <published>2026-12-05T01:30:11+00:00</published>
-  <updated>2026-12-09T22:16:21+00:00</updated>
-  <media:group>
-   <media:title>Entrelinhas: Marta Sanz, Júlio Verne e Rui Couceiro  - 232 | 04/12/26</media:title>
-   <media:content url="https://www.youtube.com/v/EIEBAIdpptk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/EIEBAIdpptk/hqdefault.jpg" width="480" height="360"/>
-   <media:description>No Entrelinhas desta semana, a escritora espanhola Marta Sanz apresenta seu livro “Minha clavícula e outros imensos desajustes”, uma obra que explora inquietações existenciais, físicas e sociais. Ela fala sobre os temas que atravessam sua literatura e as reflexões presentes em sua escrita.
-
-O programa também embarca no universo visionário de Júlio Verne, com uma visita à exposição imersiva “20 Mil Léguas Submarinas e outras viagens extraordinárias”, na Casa das Rosas, em São Paulo, que convida o público a explorar a imaginação e as aventuras do escritor francês.
-
-A edição recebe ainda o escritor português Rui Couceiro, autor de “Baiôa sem data para morrer” e “O Morro da Pena Ventosa”. Em conversa, ele aborda temas como memória, identidade e as transformações das paisagens e comunidades portuguesas.
-
-#TVCultura #SomosCultura #Entrelinhas
-
-
-Este é um canal oficial do ecossistema TV Cultura no YouTube.
-
-Inscreva-se e ative as notificações para acompanhar nossos programas, entrevistas, debates, produções infantis, música e jornalismo com a qualidade e a credibilidade da comunicação pública.
-
-Assista à nossa programação completa na TV aberta, pelo nosso site e no aplicativo gratuito Cultura Play.
-
-▶️ Assista no Cultura Play gratuitamente:
-
-• Pelo site: https://culturaplay.tvcultura.com.br/
-
-• Google Play Store: https://play.google.com/store/apps/details?id=br.com.tvcultura.culturaplay
-
-• Apple App Store: https://apps.apple.com/br/app/cultura-play/id6444855476
-
-🌐 Acesse o portal: https://tvcultura.com.br/
-
-📲 Siga as redes sociais oficiais deste programa:
-
-• Instagram: https://instagram.com/tvcultura
-
-• TikTok: https://tiktok.com/@tvcultura
-
-• X (Twitter): https://x.com/tvcultura
-
-• Facebook: https://facebook.com/tvcultura
-
-• Threads: https://www.threads.com/@tvcultura
-
-• LinkedIn: https://br.linkedin.com/company/tv-cultura
-
-#TVCultura #SomosCultura</media:description>
-   <media:community>
-    <media:starRating count="135" average="5.00" min="1" max="5"/>
-    <media:statistics views="4004"/>
+    <media:starRating count="342" average="5.00" min="1" max="5"/>
+    <media:statistics views="5814"/>
    </media:community>
   </media:group>
  </entry>
