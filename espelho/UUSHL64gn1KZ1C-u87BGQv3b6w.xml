@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/N5wumJjQP8I/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="708" average="5.00" min="1" max="5"/>
-    <media:statistics views="41913"/>
+    <media:starRating count="709" average="5.00" min="1" max="5"/>
+    <media:statistics views="41923"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="351" average="5.00" min="1" max="5"/>
-    <media:statistics views="8713"/>
+    <media:statistics views="8720"/>
    </media:community>
   </media:group>
  </entry>
@@ -75,7 +75,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1279" average="5.00" min="1" max="5"/>
-    <media:statistics views="22457"/>
+    <media:statistics views="22489"/>
    </media:community>
   </media:group>
  </entry>
@@ -98,7 +98,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="410" average="5.00" min="1" max="5"/>
-    <media:statistics views="7756"/>
+    <media:statistics views="7764"/>
    </media:community>
   </media:group>
  </entry>
@@ -121,7 +121,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="417" average="5.00" min="1" max="5"/>
-    <media:statistics views="9968"/>
+    <media:statistics views="9969"/>
    </media:community>
   </media:group>
  </entry>
@@ -144,7 +144,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="926" average="5.00" min="1" max="5"/>
-    <media:statistics views="17086"/>
+    <media:statistics views="17096"/>
    </media:community>
   </media:group>
  </entry>
@@ -190,7 +190,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="502" average="5.00" min="1" max="5"/>
-    <media:statistics views="13740"/>
+    <media:statistics views="13739"/>
    </media:community>
   </media:group>
  </entry>
@@ -213,7 +213,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="644" average="5.00" min="1" max="5"/>
-    <media:statistics views="18869"/>
+    <media:statistics views="18874"/>
    </media:community>
   </media:group>
  </entry>
@@ -236,7 +236,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="686" average="5.00" min="1" max="5"/>
-    <media:statistics views="12072"/>
+    <media:statistics views="12073"/>
    </media:community>
   </media:group>
  </entry>
@@ -259,7 +259,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="358" average="5.00" min="1" max="5"/>
-    <media:statistics views="9553"/>
+    <media:statistics views="9555"/>
    </media:community>
   </media:group>
  </entry>
@@ -305,7 +305,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1800" average="5.00" min="1" max="5"/>
-    <media:statistics views="34668"/>
+    <media:statistics views="34683"/>
    </media:community>
   </media:group>
  </entry>
@@ -351,7 +351,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="626" average="5.00" min="1" max="5"/>
-    <media:statistics views="17726"/>
+    <media:statistics views="17737"/>
    </media:community>
   </media:group>
  </entry>
