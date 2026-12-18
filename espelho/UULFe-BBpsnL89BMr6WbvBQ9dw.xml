@@ -29,7 +29,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="2013" average="5.00" min="1" max="5"/>
-    <media:statistics views="569821"/>
+    <media:statistics views="569941"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="830" average="5.00" min="1" max="5"/>
-    <media:statistics views="206084"/>
+    <media:statistics views="206140"/>
    </media:community>
   </media:group>
  </entry>
@@ -75,7 +75,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1587" average="5.00" min="1" max="5"/>
-    <media:statistics views="950748"/>
+    <media:statistics views="950862"/>
    </media:community>
   </media:group>
  </entry>
@@ -98,7 +98,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="2136" average="5.00" min="1" max="5"/>
-    <media:statistics views="414554"/>
+    <media:statistics views="414744"/>
    </media:community>
   </media:group>
  </entry>
@@ -121,7 +121,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="3408" average="5.00" min="1" max="5"/>
-    <media:statistics views="427453"/>
+    <media:statistics views="427513"/>
    </media:community>
   </media:group>
  </entry>
@@ -143,8 +143,8 @@
    <media:thumbnail url="https://i1.ytimg.com/vi/hHorvJXDXfY/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="3862" average="5.00" min="1" max="5"/>
-    <media:statistics views="526057"/>
+    <media:starRating count="3861" average="5.00" min="1" max="5"/>
+    <media:statistics views="526105"/>
    </media:community>
   </media:group>
  </entry>
@@ -166,8 +166,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/B16k6UVcDWQ/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="3185" average="5.00" min="1" max="5"/>
-    <media:statistics views="487412"/>
+    <media:starRating count="3184" average="5.00" min="1" max="5"/>
+    <media:statistics views="487514"/>
    </media:community>
   </media:group>
  </entry>
@@ -189,8 +189,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/maqUX54IjzY/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="3822" average="5.00" min="1" max="5"/>
-    <media:statistics views="484403"/>
+    <media:starRating count="3821" average="5.00" min="1" max="5"/>
+    <media:statistics views="484413"/>
    </media:community>
   </media:group>
  </entry>
@@ -213,7 +213,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="4484" average="5.00" min="1" max="5"/>
-    <media:statistics views="570030"/>
+    <media:statistics views="570062"/>
    </media:community>
   </media:group>
  </entry>
@@ -236,7 +236,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="3382" average="5.00" min="1" max="5"/>
-    <media:statistics views="534184"/>
+    <media:statistics views="534221"/>
    </media:community>
   </media:group>
  </entry>
@@ -259,7 +259,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="2769" average="5.00" min="1" max="5"/>
-    <media:statistics views="539204"/>
+    <media:statistics views="539244"/>
    </media:community>
   </media:group>
  </entry>
@@ -282,7 +282,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="2992" average="5.00" min="1" max="5"/>
-    <media:statistics views="516028"/>
+    <media:statistics views="516064"/>
    </media:community>
   </media:group>
  </entry>
@@ -305,7 +305,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="4681" average="5.00" min="1" max="5"/>
-    <media:statistics views="579185"/>
+    <media:statistics views="579208"/>
    </media:community>
   </media:group>
  </entry>
@@ -328,7 +328,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="4131" average="5.00" min="1" max="5"/>
-    <media:statistics views="598495"/>
+    <media:statistics views="598531"/>
    </media:community>
   </media:group>
  </entry>
@@ -361,7 +361,7 @@ Facebook | http://bit.ly/2ACuznB
 Instagram | https://instagram.com/patatipatata</media:description>
    <media:community>
     <media:starRating count="3748" average="5.00" min="1" max="5"/>
-    <media:statistics views="511614"/>
+    <media:statistics views="511630"/>
    </media:community>
   </media:group>
  </entry>
