@@ -11,6 +11,29 @@
  </author>
  <published>2019-06-16T20:46:21+00:00</published>
  <entry>
+  <id>yt:video:QIQUC8P-78s</id>
+  <yt:videoId>QIQUC8P-78s</yt:videoId>
+  <yt:channelId>UCaXccGl0eQT2DnP3VAH40DQ</yt:channelId>
+  <title>Vídeo completo relacionado!</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/QIQUC8P-78s"/>
+  <author>
+   <name>História em Meia Hora</name>
+   <uri>https://www.youtube.com/channel/UCaXccGl0eQT2DnP3VAH40DQ</uri>
+  </author>
+  <published>2026-12-18T13:02:40+00:00</published>
+  <updated>2026-12-18T13:43:05+00:00</updated>
+  <media:group>
+   <media:title>Vídeo completo relacionado!</media:title>
+   <media:content url="https://www.youtube.com/v/QIQUC8P-78s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/QIQUC8P-78s/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="45"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:HEaYOuxu_rA</id>
   <yt:videoId>HEaYOuxu_rA</yt:videoId>
   <yt:channelId>UCaXccGl0eQT2DnP3VAH40DQ</yt:channelId>
@@ -29,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="7" average="5.00" min="1" max="5"/>
-    <media:statistics views="165"/>
+    <media:statistics views="167"/>
    </media:community>
   </media:group>
  </entry>
@@ -110,8 +133,8 @@ REFERÊNCIAS USADAS:
 - CARVALHO, José Murilo de. (2002), Os bestializados: o Rio de Janeiro e a República que não foi 3 ed. São Paulo, Companhia das Letras.
 - FERREIRA, Jorge (org.). (2001), O populismo e sua história: debate e crítica 1a edição. Rio de Janeiro, Civilização Brasileira</media:description>
    <media:community>
-    <media:starRating count="650" average="5.00" min="1" max="5"/>
-    <media:statistics views="14442"/>
+    <media:starRating count="651" average="5.00" min="1" max="5"/>
+    <media:statistics views="14572"/>
    </media:community>
   </media:group>
  </entry>
@@ -239,7 +262,7 @@ REFERÊNCIAS USADAS:
 - National Geographic. &quot;Emperor Qin&quot; e a cobertura sobre o exército de terracota.</media:description>
    <media:community>
     <media:starRating count="638" average="5.00" min="1" max="5"/>
-    <media:statistics views="14130"/>
+    <media:statistics views="14149"/>
    </media:community>
   </media:group>
  </entry>
@@ -371,7 +394,7 @@ REFERÊNCIAS USADAS:
 - CARNEIRO, Maria Luiza Tucci. Antissemitismo na Era Vargas. São Paulo: Brasiliense, 1987.</media:description>
    <media:community>
     <media:starRating count="1446" average="5.00" min="1" max="5"/>
-    <media:statistics views="44685"/>
+    <media:statistics views="44757"/>
    </media:community>
   </media:group>
  </entry>
@@ -506,7 +529,7 @@ REFERÊNCIAS USADAS:
 - Jus.com.br, &quot;A origem do sufrágio feminino no Brasil&quot;, 2018.</media:description>
    <media:community>
     <media:starRating count="585" average="5.00" min="1" max="5"/>
-    <media:statistics views="13962"/>
+    <media:statistics views="13966"/>
    </media:community>
   </media:group>
  </entry>
@@ -640,31 +663,8 @@ REFERÊNCIAS USADAS:
 - Verbetes de enciclopédia consultados sobre Antonio Gramsci, Prison Notebooks e Cultural Hegemony.
 - Politize!, &quot;Marxismo cultural: o que é isso?&quot;, 2019.</media:description>
    <media:community>
-    <media:starRating count="4552" average="5.00" min="1" max="5"/>
-    <media:statistics views="154582"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:bK1ttErHnX8</id>
-  <yt:videoId>bK1ttErHnX8</yt:videoId>
-  <yt:channelId>UCaXccGl0eQT2DnP3VAH40DQ</yt:channelId>
-  <title>VÍDEO COMPLETO RELACIONADO!</title>
-  <link rel="alternate" href="https://www.youtube.com/shorts/bK1ttErHnX8"/>
-  <author>
-   <name>História em Meia Hora</name>
-   <uri>https://www.youtube.com/channel/UCaXccGl0eQT2DnP3VAH40DQ</uri>
-  </author>
-  <published>2026-11-11T15:18:48+00:00</published>
-  <updated>2026-12-12T21:27:44+00:00</updated>
-  <media:group>
-   <media:title>VÍDEO COMPLETO RELACIONADO!</media:title>
-   <media:content url="https://www.youtube.com/v/bK1ttErHnX8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/bK1ttErHnX8/hqdefault.jpg" width="480" height="360"/>
-   <media:description></media:description>
-   <media:community>
-    <media:starRating count="43" average="5.00" min="1" max="5"/>
-    <media:statistics views="476"/>
+    <media:starRating count="4553" average="5.00" min="1" max="5"/>
+    <media:statistics views="154632"/>
    </media:community>
   </media:group>
  </entry>

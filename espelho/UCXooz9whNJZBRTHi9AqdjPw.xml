@@ -21,15 +21,15 @@
    <uri>https://www.youtube.com/channel/UCXooz9whNJZBRTHi9AqdjPw</uri>
   </author>
   <published>2026-12-17T16:16:46+00:00</published>
-  <updated>2026-12-17T18:51:55+00:00</updated>
+  <updated>2026-12-18T08:04:47+00:00</updated>
   <media:group>
    <media:title>Te amar foi ilusão! 💔</media:title>
    <media:content url="https://www.youtube.com/v/T8uAP9sdkXs?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
    <media:thumbnail url="https://i1.ytimg.com/vi/T8uAP9sdkXs/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="790" average="5.00" min="1" max="5"/>
-    <media:statistics views="9255"/>
+    <media:starRating count="1055" average="5.00" min="1" max="5"/>
+    <media:statistics views="16063"/>
    </media:community>
   </media:group>
  </entry>
@@ -51,8 +51,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/MU9ldfhffEQ/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="1261" average="5.00" min="1" max="5"/>
-    <media:statistics views="22388"/>
+    <media:starRating count="1317" average="5.00" min="1" max="5"/>
+    <media:statistics views="24328"/>
    </media:community>
   </media:group>
  </entry>
@@ -74,8 +74,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/6qcWGrSR2sM/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="2558" average="5.00" min="1" max="5"/>
-    <media:statistics views="71346"/>
+    <media:starRating count="2607" average="5.00" min="1" max="5"/>
+    <media:statistics views="73787"/>
    </media:community>
   </media:group>
  </entry>
@@ -97,8 +97,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/buUC12HxAho/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="1539" average="5.00" min="1" max="5"/>
-    <media:statistics views="27305"/>
+    <media:starRating count="1546" average="5.00" min="1" max="5"/>
+    <media:statistics views="27623"/>
    </media:community>
   </media:group>
  </entry>
@@ -120,8 +120,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/EeomKZPI6M0/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="1271" average="5.00" min="1" max="5"/>
-    <media:statistics views="21975"/>
+    <media:starRating count="1274" average="5.00" min="1" max="5"/>
+    <media:statistics views="22105"/>
    </media:community>
   </media:group>
  </entry>
@@ -143,8 +143,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/ylmr9Clc270/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="1667" average="5.00" min="1" max="5"/>
-    <media:statistics views="36924"/>
+    <media:starRating count="1669" average="5.00" min="1" max="5"/>
+    <media:statistics views="37072"/>
    </media:community>
   </media:group>
  </entry>
@@ -166,8 +166,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/v1c5QYHSEkk/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="2526" average="5.00" min="1" max="5"/>
-    <media:statistics views="61436"/>
+    <media:starRating count="2527" average="5.00" min="1" max="5"/>
+    <media:statistics views="61610"/>
    </media:community>
   </media:group>
  </entry>
@@ -189,8 +189,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/SoURv-hrboI/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="1286" average="5.00" min="1" max="5"/>
-    <media:statistics views="34753"/>
+    <media:starRating count="1289" average="5.00" min="1" max="5"/>
+    <media:statistics views="34975"/>
    </media:community>
   </media:group>
  </entry>
@@ -212,8 +212,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/g-hO90mZBQc/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="1311" average="5.00" min="1" max="5"/>
-    <media:statistics views="21650"/>
+    <media:starRating count="1310" average="5.00" min="1" max="5"/>
+    <media:statistics views="21698"/>
    </media:community>
   </media:group>
  </entry>
@@ -235,8 +235,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/Fodh8XBJJ8E/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="3497" average="5.00" min="1" max="5"/>
-    <media:statistics views="71128"/>
+    <media:starRating count="3506" average="5.00" min="1" max="5"/>
+    <media:statistics views="71347"/>
    </media:community>
   </media:group>
  </entry>
@@ -259,7 +259,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1172" average="5.00" min="1" max="5"/>
-    <media:statistics views="18711"/>
+    <media:statistics views="18785"/>
    </media:community>
   </media:group>
  </entry>
@@ -281,8 +281,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/rpXb4owQyZk/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="1855" average="5.00" min="1" max="5"/>
-    <media:statistics views="27708"/>
+    <media:starRating count="1856" average="5.00" min="1" max="5"/>
+    <media:statistics views="27768"/>
    </media:community>
   </media:group>
  </entry>
@@ -305,7 +305,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="2637" average="5.00" min="1" max="5"/>
-    <media:statistics views="31458"/>
+    <media:statistics views="31503"/>
    </media:community>
   </media:group>
  </entry>
@@ -328,7 +328,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1647" average="5.00" min="1" max="5"/>
-    <media:statistics views="26082"/>
+    <media:statistics views="26123"/>
    </media:community>
   </media:group>
  </entry>
@@ -351,7 +351,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1042" average="5.00" min="1" max="5"/>
-    <media:statistics views="21801"/>
+    <media:statistics views="21837"/>
    </media:community>
   </media:group>
  </entry>

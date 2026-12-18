@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/N5wumJjQP8I/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="718" average="5.00" min="1" max="5"/>
-    <media:statistics views="42097"/>
+    <media:starRating count="720" average="5.00" min="1" max="5"/>
+    <media:statistics views="42139"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="352" average="5.00" min="1" max="5"/>
-    <media:statistics views="8742"/>
+    <media:statistics views="8755"/>
    </media:community>
   </media:group>
  </entry>
@@ -75,7 +75,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1284" average="5.00" min="1" max="5"/>
-    <media:statistics views="22598"/>
+    <media:statistics views="22614"/>
    </media:community>
   </media:group>
  </entry>
@@ -97,8 +97,8 @@
    <media:thumbnail url="https://i1.ytimg.com/vi/pYN6TAGyXjM/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="411" average="5.00" min="1" max="5"/>
-    <media:statistics views="7794"/>
+    <media:starRating count="412" average="5.00" min="1" max="5"/>
+    <media:statistics views="7801"/>
    </media:community>
   </media:group>
  </entry>
@@ -121,7 +121,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="418" average="5.00" min="1" max="5"/>
-    <media:statistics views="9990"/>
+    <media:statistics views="10007"/>
    </media:community>
   </media:group>
  </entry>
@@ -144,7 +144,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="926" average="5.00" min="1" max="5"/>
-    <media:statistics views="17159"/>
+    <media:statistics views="17178"/>
    </media:community>
   </media:group>
  </entry>
@@ -230,8 +230,8 @@ SOM LIVRE
 A&amp;R: Tony Vieira, Alexandre Fernandes, Lucas Nunes
 MKT: Cristina Leuzinger, Carolina Muniz, João Victor Gomes</media:description>
    <media:community>
-    <media:starRating count="17599" average="5.00" min="1" max="5"/>
-    <media:statistics views="25780767"/>
+    <media:starRating count="17618" average="5.00" min="1" max="5"/>
+    <media:statistics views="25937279"/>
    </media:community>
   </media:group>
  </entry>
@@ -254,7 +254,7 @@ MKT: Cristina Leuzinger, Carolina Muniz, João Victor Gomes</media:description>
    <media:description></media:description>
    <media:community>
     <media:starRating count="349" average="5.00" min="1" max="5"/>
-    <media:statistics views="8889"/>
+    <media:statistics views="8900"/>
    </media:community>
   </media:group>
  </entry>
@@ -277,7 +277,7 @@ MKT: Cristina Leuzinger, Carolina Muniz, João Victor Gomes</media:description>
    <media:description></media:description>
    <media:community>
     <media:starRating count="501" average="5.00" min="1" max="5"/>
-    <media:statistics views="13752"/>
+    <media:statistics views="13761"/>
    </media:community>
   </media:group>
  </entry>
@@ -299,8 +299,8 @@ MKT: Cristina Leuzinger, Carolina Muniz, João Victor Gomes</media:description>
    <media:thumbnail url="https://i3.ytimg.com/vi/b3-qt1Yi0Hg/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="644" average="5.00" min="1" max="5"/>
-    <media:statistics views="18897"/>
+    <media:starRating count="645" average="5.00" min="1" max="5"/>
+    <media:statistics views="18913"/>
    </media:community>
   </media:group>
  </entry>
@@ -323,7 +323,7 @@ MKT: Cristina Leuzinger, Carolina Muniz, João Victor Gomes</media:description>
    <media:description></media:description>
    <media:community>
     <media:starRating count="686" average="5.00" min="1" max="5"/>
-    <media:statistics views="12082"/>
+    <media:statistics views="12086"/>
    </media:community>
   </media:group>
  </entry>
@@ -346,7 +346,7 @@ MKT: Cristina Leuzinger, Carolina Muniz, João Victor Gomes</media:description>
    <media:description></media:description>
    <media:community>
     <media:starRating count="357" average="5.00" min="1" max="5"/>
-    <media:statistics views="9568"/>
+    <media:statistics views="9570"/>
    </media:community>
   </media:group>
  </entry>
@@ -369,7 +369,7 @@ MKT: Cristina Leuzinger, Carolina Muniz, João Victor Gomes</media:description>
    <media:description></media:description>
    <media:community>
     <media:starRating count="510" average="5.00" min="1" max="5"/>
-    <media:statistics views="10525"/>
+    <media:statistics views="10527"/>
    </media:community>
   </media:group>
  </entry>
@@ -392,7 +392,7 @@ MKT: Cristina Leuzinger, Carolina Muniz, João Victor Gomes</media:description>
    <media:description></media:description>
    <media:community>
     <media:starRating count="1802" average="5.00" min="1" max="5"/>
-    <media:statistics views="34729"/>
+    <media:statistics views="34755"/>
    </media:community>
   </media:group>
  </entry>
@@ -415,7 +415,7 @@ MKT: Cristina Leuzinger, Carolina Muniz, João Victor Gomes</media:description>
    <media:description></media:description>
    <media:community>
     <media:starRating count="981" average="5.00" min="1" max="5"/>
-    <media:statistics views="19670"/>
+    <media:statistics views="19674"/>
    </media:community>
   </media:group>
  </entry>
