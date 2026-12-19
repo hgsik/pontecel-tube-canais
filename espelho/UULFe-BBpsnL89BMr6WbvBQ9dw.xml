@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/SCeRnYbJS2s/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="2017" average="5.00" min="1" max="5"/>
-    <media:statistics views="570363"/>
+    <media:starRating count="2018" average="5.00" min="1" max="5"/>
+    <media:statistics views="570401"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="830" average="5.00" min="1" max="5"/>
-    <media:statistics views="206438"/>
+    <media:statistics views="206491"/>
    </media:community>
   </media:group>
  </entry>
@@ -75,7 +75,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1589" average="5.00" min="1" max="5"/>
-    <media:statistics views="951469"/>
+    <media:statistics views="951678"/>
    </media:community>
   </media:group>
  </entry>
@@ -98,7 +98,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="2137" average="5.00" min="1" max="5"/>
-    <media:statistics views="415046"/>
+    <media:statistics views="415123"/>
    </media:community>
   </media:group>
  </entry>
@@ -121,7 +121,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="3408" average="5.00" min="1" max="5"/>
-    <media:statistics views="427700"/>
+    <media:statistics views="427758"/>
    </media:community>
   </media:group>
  </entry>
@@ -144,7 +144,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="3861" average="5.00" min="1" max="5"/>
-    <media:statistics views="526278"/>
+    <media:statistics views="526302"/>
    </media:community>
   </media:group>
  </entry>
@@ -167,7 +167,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="3184" average="5.00" min="1" max="5"/>
-    <media:statistics views="487621"/>
+    <media:statistics views="487673"/>
    </media:community>
   </media:group>
  </entry>
@@ -190,7 +190,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="3821" average="5.00" min="1" max="5"/>
-    <media:statistics views="484476"/>
+    <media:statistics views="484498"/>
    </media:community>
   </media:group>
  </entry>
@@ -213,7 +213,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="4484" average="5.00" min="1" max="5"/>
-    <media:statistics views="570184"/>
+    <media:statistics views="570206"/>
    </media:community>
   </media:group>
  </entry>
@@ -236,7 +236,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="3382" average="5.00" min="1" max="5"/>
-    <media:statistics views="534371"/>
+    <media:statistics views="534402"/>
    </media:community>
   </media:group>
  </entry>
@@ -259,7 +259,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="2769" average="5.00" min="1" max="5"/>
-    <media:statistics views="539434"/>
+    <media:statistics views="539478"/>
    </media:community>
   </media:group>
  </entry>
@@ -282,7 +282,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="2992" average="5.00" min="1" max="5"/>
-    <media:statistics views="516194"/>
+    <media:statistics views="516224"/>
    </media:community>
   </media:group>
  </entry>
@@ -305,7 +305,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="4681" average="5.00" min="1" max="5"/>
-    <media:statistics views="579326"/>
+    <media:statistics views="579355"/>
    </media:community>
   </media:group>
  </entry>
@@ -320,7 +320,7 @@
    <uri>https://www.youtube.com/channel/UCe-BBpsnL89BMr6WbvBQ9dw</uri>
   </author>
   <published>2025-03-11T22:02:34+00:00</published>
-  <updated>2026-10-04T07:41:09+00:00</updated>
+  <updated>2026-12-19T01:10:48+00:00</updated>
   <media:group>
    <media:title>QUAL SERÁ O MISTERIO DA CAPSULA DO TEMPO, AMIGUINHO? 🤔</media:title>
    <media:content url="https://www.youtube.com/v/n658l9WOQys?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -328,7 +328,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="4131" average="5.00" min="1" max="5"/>
-    <media:statistics views="598599"/>
+    <media:statistics views="598629"/>
    </media:community>
   </media:group>
  </entry>
@@ -361,7 +361,7 @@ Facebook | http://bit.ly/2ACuznB
 Instagram | https://instagram.com/patatipatata</media:description>
    <media:community>
     <media:starRating count="3748" average="5.00" min="1" max="5"/>
-    <media:statistics views="511885"/>
+    <media:statistics views="511938"/>
    </media:community>
   </media:group>
  </entry>
