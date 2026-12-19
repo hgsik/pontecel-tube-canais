@@ -20,8 +20,8 @@
    <name>TV Cultura</name>
    <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
   </author>
-  <published>2026-12-19T13:35:45+00:00</published>
-  <updated>2026-12-19T14:12:05+00:00</updated>
+  <published>2026-12-19T15:30:09+00:00</published>
+  <updated>2026-12-19T15:58:43+00:00</updated>
   <media:group>
    <media:title>AGROCULTURA | Natal, tradições do campo, receitas práticas e efeitos do El Niño na safra |19/12/2026</media:title>
    <media:content url="https://www.youtube.com/v/Ehe2cZj7O6s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -68,8 +68,71 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="0" average="0.00" min="1" max="5"/>
-    <media:statistics views="0"/>
+    <media:starRating count="51" average="5.00" min="1" max="5"/>
+    <media:statistics views="657"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Cn1YL7NesMY</id>
+  <yt:videoId>Cn1YL7NesMY</yt:videoId>
+  <yt:channelId>UCjOJvvYe6tyEHY21OD33h8A</yt:channelId>
+  <title>VITRINE | CONEXÕES REAIS E AMIZADE SEM FINS LUCRATIVOS | 20/12/2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Cn1YL7NesMY"/>
+  <author>
+   <name>TV Cultura</name>
+   <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
+  </author>
+  <published>2026-12-19T14:23:00+00:00</published>
+  <updated>2026-12-19T14:56:32+00:00</updated>
+  <media:group>
+   <media:title>VITRINE | CONEXÕES REAIS E AMIZADE SEM FINS LUCRATIVOS | 20/12/2026</media:title>
+   <media:content url="https://www.youtube.com/v/Cn1YL7NesMY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/Cn1YL7NesMY/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Neste programa, o Vitrine reflete sobre amizade, presença e os desafios de cultivar vínculos dentro e fora das telas.
+
+Joice Berth, Renato Noguera, Elisama Santos, Juv, Daniela Arrais e Paulo Vieira compartilham diferentes olhares sobre amizade, solidão, pertencimento e a importância de conexões verdadeiras.
+
+O programa também estreia o quadro “Tudo por Trás de”, que acompanha os bastidores do encontro do rapper Emicida com a orquestra Brasil Jazz Sinfônica, na Sala São Paulo, para a gravação do especial de fim de ano da TV Cultura.
+
+#Vitrine #TVCultura #SomosCultura
+
+
+
+Este é um canal oficial do ecossistema TV Cultura no YouTube.
+
+Inscreva-se e ative as notificações para acompanhar nossos programas, entrevistas, debates, produções infantis, música e jornalismo com a qualidade e a credibilidade da comunicação pública.
+
+Assista à nossa programação completa na TV aberta, pelo nosso site e no aplicativo gratuito Cultura Play.
+
+▶️ Assista no Cultura Play gratuitamente:
+
+• Pelo site: https://culturaplay.tvcultura.com.br/
+
+• Google Play Store: https://play.google.com/store/apps/details?id=br.com.tvcultura.culturaplay
+
+• Apple App Store: https://apps.apple.com/br/app/cultura-play/id6444855476
+
+🌐 Acesse o portal: https://tvcultura.com.br/
+
+📲 Siga as redes sociais oficiais deste programa:
+
+• Instagram: https://instagram.com/tvcultura
+
+• TikTok: https://tiktok.com/@tvcultura
+
+• X (Twitter): https://x.com/tvcultura
+
+• Facebook: https://facebook.com/tvcultura
+
+• Threads: https://www.threads.com/@tvcultura
+
+• LinkedIn: https://br.linkedin.com/company/tv-cultura
+
+#TVCultura #SomosCultura</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="1"/>
    </media:community>
   </media:group>
  </entry>
@@ -100,8 +163,8 @@ E nossa reportagem visita o projeto Ler à Luz da Lua, no Sesc 24 de Maio, que r
 
 #TVCultura #SomosCultura #Entrelinhas</media:description>
    <media:community>
-    <media:starRating count="73" average="5.00" min="1" max="5"/>
-    <media:statistics views="1684"/>
+    <media:starRating count="85" average="5.00" min="1" max="5"/>
+    <media:statistics views="2065"/>
    </media:community>
   </media:group>
  </entry>
@@ -160,8 +223,8 @@ LinkedIn: https://br.linkedin.com/company/tv-cultura
 
 #BemBrasil #Martnalia #Samba #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="13" average="5.00" min="1" max="5"/>
-    <media:statistics views="668"/>
+    <media:starRating count="15" average="5.00" min="1" max="5"/>
+    <media:statistics views="735"/>
    </media:community>
   </media:group>
  </entry>
@@ -288,7 +351,7 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="12" average="5.00" min="1" max="5"/>
+    <media:starRating count="16" average="5.00" min="1" max="5"/>
     <media:statistics views="0"/>
    </media:community>
   </media:group>
@@ -350,7 +413,7 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 #TVCultura #SomosCultura</media:description>
    <media:community>
     <media:starRating count="27" average="5.00" min="1" max="5"/>
-    <media:statistics views="928"/>
+    <media:statistics views="979"/>
    </media:community>
   </media:group>
  </entry>
@@ -410,7 +473,7 @@ LinkedIn: https://br.linkedin.com/company/tv-cultura
 #BemBrasil #Martnalia #Samba #TVCultura #SomosCultura</media:description>
    <media:community>
     <media:starRating count="5" average="5.00" min="1" max="5"/>
-    <media:statistics views="617"/>
+    <media:statistics views="645"/>
    </media:community>
   </media:group>
  </entry>
@@ -472,7 +535,7 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 #TVCultura #SomosCultura</media:description>
    <media:community>
     <media:starRating count="61" average="5.00" min="1" max="5"/>
-    <media:statistics views="1972"/>
+    <media:statistics views="2002"/>
    </media:community>
   </media:group>
  </entry>
@@ -532,8 +595,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="32" average="5.00" min="1" max="5"/>
-    <media:statistics views="1785"/>
+    <media:starRating count="33" average="5.00" min="1" max="5"/>
+    <media:statistics views="1853"/>
    </media:community>
   </media:group>
  </entry>
@@ -597,8 +660,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="78" average="5.00" min="1" max="5"/>
-    <media:statistics views="2022"/>
+    <media:starRating count="79" average="5.00" min="1" max="5"/>
+    <media:statistics views="2082"/>
    </media:community>
   </media:group>
  </entry>
@@ -660,7 +723,7 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 #TVCultura #SomosCultura</media:description>
    <media:community>
     <media:starRating count="32" average="5.00" min="1" max="5"/>
-    <media:statistics views="1167"/>
+    <media:statistics views="1176"/>
    </media:community>
   </media:group>
  </entry>
@@ -722,7 +785,7 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 #TVCultura #SomosCultura</media:description>
    <media:community>
     <media:starRating count="29" average="5.00" min="1" max="5"/>
-    <media:statistics views="961"/>
+    <media:statistics views="966"/>
    </media:community>
   </media:group>
  </entry>
@@ -784,7 +847,7 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 #TVCultura #SomosCultura</media:description>
    <media:community>
     <media:starRating count="42" average="5.00" min="1" max="5"/>
-    <media:statistics views="878"/>
+    <media:statistics views="871"/>
    </media:community>
   </media:group>
  </entry>
@@ -844,70 +907,8 @@ Assista à nossa programação completa na TV aberta, pelo nosso site e no aplic
 
 #TVCultura #SomosCultura</media:description>
    <media:community>
-    <media:starRating count="30" average="5.00" min="1" max="5"/>
-    <media:statistics views="897"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:zBlo2X6OC3M</id>
-  <yt:videoId>zBlo2X6OC3M</yt:videoId>
-  <yt:channelId>UCjOJvvYe6tyEHY21OD33h8A</yt:channelId>
-  <title>BEM BRASIL | Clássicos da MPB com Mart'nália: &quot;Quem Te Viu, Quem Te Vê&quot; e &quot;Onda Anda Você&quot;</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=zBlo2X6OC3M"/>
-  <author>
-   <name>TV Cultura</name>
-   <uri>https://www.youtube.com/channel/UCjOJvvYe6tyEHY21OD33h8A</uri>
-  </author>
-  <published>2026-12-15T22:04:43+00:00</published>
-  <updated>2026-12-15T22:04:45+00:00</updated>
-  <media:group>
-   <media:title>BEM BRASIL | Clássicos da MPB com Mart'nália: &quot;Quem Te Viu, Quem Te Vê&quot; e &quot;Onda Anda Você&quot;</media:title>
-   <media:content url="https://www.youtube.com/v/zBlo2X6OC3M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/zBlo2X6OC3M/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Mart'nália apresenta &quot;Quem Te Viu, Quem Te Vê&quot;, &quot;Onda Anda Você&quot; e &quot;Estácio, Holly Estácio&quot; no Bem Brasil, na TV Cultura.
-
-Com apresentação de Wandi Doratiotto e Roberta Martinelli, o programa recebe a cantora, compositora e instrumentista Mart'nália em uma apresentação de samba e música popular brasileira. 
-
-Neste corte, ela interpreta &quot;Quem Te Viu, Quem Te Vê&quot;, &quot;Onda Anda Você&quot; e &quot;Estácio, Holly Estácio&quot;.
-
-Exibido originalmente em 13/12/2026.
-O Bem Brasil vai ao ar na TV Cultura [Inserir dia e horário, ex: aos domingos, às 11h].
-
-Assista à íntegra: https://youtube.com/live/cw6ZjMcNMW4?feature=share
-
-Este é um canal oficial do ecossistema TV Cultura no YouTube. Inscreva-se e ative as notificações para acompanhar nossos programas, entrevistas, debates, produções infantis, música e jornalismo com a qualidade e a credibilidade da comunicação pública.
-
-Assista à nossa programação completa na TV aberta, pelo nosso site e no aplicativo gratuito Cultura Play, disponível para celular, tablet e Smart TV.
-
-▶️ Assista no Cultura Play gratuitamente:
-
-Pelo site: https://culturaplay.tvcultura.com.br/
-
-Google Play Store: https://play.google.com/store/apps/details?id=br.com.tvcultura.culturaplay
-
-Apple App Store: https://apps.apple.com/br/app/cultura-play/id6444855476
-
-🌐 Acesse o portal: https://tvcultura.com.br/
-
-📲 Siga as redes sociais oficiais deste programa:
-
-Instagram: https://instagram.com/tvcultura
-
-TikTok: https://tiktok.com/@tvcultura
-
-X (Twitter): https://x.com/tvcultura
-
-Facebook: https://facebook.com/tvcultura
-
-Threads: https://www.threads.com/@tvcultura
-
-LinkedIn: https://br.linkedin.com/company/tv-cultura
-
-#BemBrasil #Martnalia #Samba #TVCultura #SomosCultura</media:description>
-   <media:community>
-    <media:starRating count="35" average="5.00" min="1" max="5"/>
-    <media:statistics views="1418"/>
+    <media:starRating count="31" average="5.00" min="1" max="5"/>
+    <media:statistics views="911"/>
    </media:community>
   </media:group>
  </entry>
