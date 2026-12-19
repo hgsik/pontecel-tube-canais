@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/N5wumJjQP8I/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="724" average="5.00" min="1" max="5"/>
-    <media:statistics views="42247"/>
+    <media:starRating count="725" average="5.00" min="1" max="5"/>
+    <media:statistics views="42265"/>
    </media:community>
   </media:group>
  </entry>
@@ -75,7 +75,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1286" average="5.00" min="1" max="5"/>
-    <media:statistics views="22690"/>
+    <media:statistics views="22697"/>
    </media:community>
   </media:group>
  </entry>
@@ -121,7 +121,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="418" average="5.00" min="1" max="5"/>
-    <media:statistics views="10037"/>
+    <media:statistics views="10038"/>
    </media:community>
   </media:group>
  </entry>
@@ -144,7 +144,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="933" average="5.00" min="1" max="5"/>
-    <media:statistics views="17225"/>
+    <media:statistics views="17237"/>
    </media:community>
   </media:group>
  </entry>
@@ -167,7 +167,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="349" average="5.00" min="1" max="5"/>
-    <media:statistics views="8919"/>
+    <media:statistics views="8915"/>
    </media:community>
   </media:group>
  </entry>
@@ -213,7 +213,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="646" average="5.00" min="1" max="5"/>
-    <media:statistics views="18951"/>
+    <media:statistics views="18964"/>
    </media:community>
   </media:group>
  </entry>
@@ -305,7 +305,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1804" average="5.00" min="1" max="5"/>
-    <media:statistics views="34818"/>
+    <media:statistics views="34821"/>
    </media:community>
   </media:group>
  </entry>
@@ -328,7 +328,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="981" average="5.00" min="1" max="5"/>
-    <media:statistics views="19693"/>
+    <media:statistics views="19689"/>
    </media:community>
   </media:group>
  </entry>
