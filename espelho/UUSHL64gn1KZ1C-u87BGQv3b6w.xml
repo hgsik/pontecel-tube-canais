@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/N5wumJjQP8I/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="725" average="5.00" min="1" max="5"/>
-    <media:statistics views="42266"/>
+    <media:starRating count="727" average="5.00" min="1" max="5"/>
+    <media:statistics views="42336"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="355" average="5.00" min="1" max="5"/>
-    <media:statistics views="8789"/>
+    <media:statistics views="8799"/>
    </media:community>
   </media:group>
  </entry>
@@ -75,7 +75,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1286" average="5.00" min="1" max="5"/>
-    <media:statistics views="22712"/>
+    <media:statistics views="22738"/>
    </media:community>
   </media:group>
  </entry>
@@ -98,7 +98,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="413" average="5.00" min="1" max="5"/>
-    <media:statistics views="7830"/>
+    <media:statistics views="7834"/>
    </media:community>
   </media:group>
  </entry>
@@ -121,7 +121,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="418" average="5.00" min="1" max="5"/>
-    <media:statistics views="10039"/>
+    <media:statistics views="10042"/>
    </media:community>
   </media:group>
  </entry>
@@ -136,7 +136,7 @@
    <uri>https://www.youtube.com/channel/UCL64gn1KZ1C-u87BGQv3b6w</uri>
   </author>
   <published>2026-10-23T21:33:47+00:00</published>
-  <updated>2026-12-01T06:17:53+00:00</updated>
+  <updated>2026-12-20T07:36:44+00:00</updated>
   <media:group>
    <media:title>Ai ai ai ai Primavera… Quem aí já tá ouvindo Primavera no repeat? #jorgeemateus</media:title>
    <media:content url="https://www.youtube.com/v/iZmzqMlnwSo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -144,7 +144,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="933" average="5.00" min="1" max="5"/>
-    <media:statistics views="17246"/>
+    <media:statistics views="17278"/>
    </media:community>
   </media:group>
  </entry>
@@ -166,8 +166,8 @@
    <media:thumbnail url="https://i3.ytimg.com/vi/no9h3rhitpY/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="349" average="5.00" min="1" max="5"/>
-    <media:statistics views="8915"/>
+    <media:starRating count="348" average="5.00" min="1" max="5"/>
+    <media:statistics views="8919"/>
    </media:community>
   </media:group>
  </entry>
@@ -190,7 +190,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="501" average="5.00" min="1" max="5"/>
-    <media:statistics views="13780"/>
+    <media:statistics views="13782"/>
    </media:community>
   </media:group>
  </entry>
@@ -213,7 +213,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="646" average="5.00" min="1" max="5"/>
-    <media:statistics views="18964"/>
+    <media:statistics views="18976"/>
    </media:community>
   </media:group>
  </entry>
@@ -236,7 +236,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="686" average="5.00" min="1" max="5"/>
-    <media:statistics views="12096"/>
+    <media:statistics views="12097"/>
    </media:community>
   </media:group>
  </entry>
@@ -259,7 +259,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="357" average="5.00" min="1" max="5"/>
-    <media:statistics views="9578"/>
+    <media:statistics views="9581"/>
    </media:community>
   </media:group>
  </entry>
@@ -282,7 +282,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="510" average="5.00" min="1" max="5"/>
-    <media:statistics views="10553"/>
+    <media:statistics views="10555"/>
    </media:community>
   </media:group>
  </entry>
@@ -305,7 +305,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1804" average="5.00" min="1" max="5"/>
-    <media:statistics views="34823"/>
+    <media:statistics views="34830"/>
    </media:community>
   </media:group>
  </entry>
@@ -328,7 +328,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="981" average="5.00" min="1" max="5"/>
-    <media:statistics views="19689"/>
+    <media:statistics views="19696"/>
    </media:community>
   </media:group>
  </entry>
@@ -351,7 +351,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="626" average="5.00" min="1" max="5"/>
-    <media:statistics views="17802"/>
+    <media:statistics views="17806"/>
    </media:community>
   </media:group>
  </entry>
