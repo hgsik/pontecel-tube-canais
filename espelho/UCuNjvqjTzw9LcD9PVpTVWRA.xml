@@ -11,6 +11,29 @@
  </author>
  <published>2016-12-12T11:53:17+00:00</published>
  <entry>
+  <id>yt:video:234p2fozFkA</id>
+  <yt:videoId>234p2fozFkA</yt:videoId>
+  <yt:channelId>UCuNjvqjTzw9LcD9PVpTVWRA</yt:channelId>
+  <title>Alguém precisa de uma bebida? | O Expresso Polar | Prime Video</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/234p2fozFkA"/>
+  <author>
+   <name>Prime Video Brasil</name>
+   <uri>https://www.youtube.com/channel/UCuNjvqjTzw9LcD9PVpTVWRA</uri>
+  </author>
+  <published>2026-12-21T21:00:35+00:00</published>
+  <updated>2026-12-21T21:03:41+00:00</updated>
+  <media:group>
+   <media:title>Alguém precisa de uma bebida? | O Expresso Polar | Prime Video</media:title>
+   <media:content url="https://www.youtube.com/v/234p2fozFkA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/234p2fozFkA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>A magia do Natal nunca envelhece #OExpressoPolar #TomHanks #Shorts</media:description>
+   <media:community>
+    <media:starRating count="23" average="5.00" min="1" max="5"/>
+    <media:statistics views="619"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:gHG3s_Yl_7k</id>
   <yt:videoId>gHG3s_Yl_7k</yt:videoId>
   <yt:channelId>UCuNjvqjTzw9LcD9PVpTVWRA</yt:channelId>
@@ -28,8 +51,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/gHG3s_Yl_7k/hqdefault.jpg" width="480" height="360"/>
    <media:description>Confira os bastidores da gravação da trilha sonora de #MaxtonHall e descubra como uma orquestra dá vida à música da série.</media:description>
    <media:community>
-    <media:starRating count="47" average="5.00" min="1" max="5"/>
-    <media:statistics views="153"/>
+    <media:starRating count="80" average="5.00" min="1" max="5"/>
+    <media:statistics views="2533"/>
    </media:community>
   </media:group>
  </entry>
@@ -44,15 +67,15 @@
    <uri>https://www.youtube.com/channel/UCuNjvqjTzw9LcD9PVpTVWRA</uri>
   </author>
   <published>2026-12-21T18:00:40+00:00</published>
-  <updated>2026-12-21T18:12:16+00:00</updated>
+  <updated>2026-12-21T20:28:53+00:00</updated>
   <media:group>
    <media:title>Verity | Trailer Oficial | Prime Video</media:title>
    <media:content url="https://www.youtube.com/v/OOs0u29GD94?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
    <media:thumbnail url="https://i4.ytimg.com/vi/OOs0u29GD94/hqdefault.jpg" width="480" height="360"/>
    <media:description>Toda história tem dois lados? Descubra #Verity, disponível pra assistir a partir de 23 de dezembro, só no Prime Video.</media:description>
    <media:community>
-    <media:starRating count="156" average="5.00" min="1" max="5"/>
-    <media:statistics views="1403"/>
+    <media:starRating count="316" average="5.00" min="1" max="5"/>
+    <media:statistics views="9950"/>
    </media:community>
   </media:group>
  </entry>
@@ -74,8 +97,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/CexuFRLJrSg/hqdefault.jpg" width="480" height="360"/>
    <media:description>Chegou a hora. June, James e toda a turma de St. Mary's estão de volta pro Natal e deixaram algo pra você embaixo da árvore. Abra o presente amanhã 🎁 #LoveMeLoveMe2</media:description>
    <media:community>
-    <media:starRating count="43" average="5.00" min="1" max="5"/>
-    <media:statistics views="987"/>
+    <media:starRating count="55" average="5.00" min="1" max="5"/>
+    <media:statistics views="1518"/>
    </media:community>
   </media:group>
  </entry>
@@ -97,8 +120,8 @@
    <media:thumbnail url="https://i1.ytimg.com/vi/D_4en3LbXpU/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="58" average="5.00" min="1" max="5"/>
-    <media:statistics views="932"/>
+    <media:starRating count="66" average="5.00" min="1" max="5"/>
+    <media:statistics views="1298"/>
    </media:community>
   </media:group>
  </entry>
@@ -120,8 +143,8 @@
    <media:thumbnail url="https://i2.ytimg.com/vi/IiJomzM3g60/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="59" average="5.00" min="1" max="5"/>
-    <media:statistics views="1548"/>
+    <media:starRating count="66" average="5.00" min="1" max="5"/>
+    <media:statistics views="1740"/>
    </media:community>
   </media:group>
  </entry>
@@ -143,8 +166,8 @@
    <media:thumbnail url="https://i1.ytimg.com/vi/TdPHYoq6HB8/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="32" average="5.00" min="1" max="5"/>
-    <media:statistics views="949"/>
+    <media:starRating count="33" average="5.00" min="1" max="5"/>
+    <media:statistics views="1029"/>
    </media:community>
   </media:group>
  </entry>
@@ -172,8 +195,8 @@ Sobre o Prime Video: Quer assistir agora? Nós temos o que você procura. Os lan
 
 #BlakeLively</media:description>
    <media:community>
-    <media:starRating count="55" average="5.00" min="1" max="5"/>
-    <media:statistics views="2013"/>
+    <media:starRating count="57" average="5.00" min="1" max="5"/>
+    <media:statistics views="2127"/>
    </media:community>
   </media:group>
  </entry>
@@ -195,8 +218,8 @@ Sobre o Prime Video: Quer assistir agora? Nós temos o que você procura. Os lan
    <media:thumbnail url="https://i1.ytimg.com/vi/DzqCr6dllsA/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="130" average="5.00" min="1" max="5"/>
-    <media:statistics views="1658"/>
+    <media:starRating count="132" average="5.00" min="1" max="5"/>
+    <media:statistics views="1719"/>
    </media:community>
   </media:group>
  </entry>
@@ -224,8 +247,8 @@ Enquanto Ruby e James fazem de tudo para salvar a formatura dela, o círculo soc
 
 A terceira temporada é baseada em “Salve-nos”, o terceiro volume da série de livros best-seller da autora Mona Kasten, publicada pela editora LYX.</media:description>
    <media:community>
-    <media:starRating count="89" average="5.00" min="1" max="5"/>
-    <media:statistics views="6568"/>
+    <media:starRating count="92" average="5.00" min="1" max="5"/>
+    <media:statistics views="6857"/>
    </media:community>
   </media:group>
  </entry>
@@ -247,8 +270,8 @@ A terceira temporada é baseada em “Salve-nos”, o terceiro volume da série 
    <media:thumbnail url="https://i1.ytimg.com/vi/di97-EYnsdI/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="81" average="5.00" min="1" max="5"/>
-    <media:statistics views="3174"/>
+    <media:starRating count="82" average="5.00" min="1" max="5"/>
+    <media:statistics views="3243"/>
    </media:community>
   </media:group>
  </entry>
@@ -284,8 +307,8 @@ Twitter: https://twitter.com/PrimeVideoBR
 
 TikTok: https://www.tiktok.com/@primevideobr</media:description>
    <media:community>
-    <media:starRating count="105" average="5.00" min="1" max="5"/>
-    <media:statistics views="2025"/>
+    <media:starRating count="108" average="5.00" min="1" max="5"/>
+    <media:statistics views="2108"/>
    </media:community>
   </media:group>
  </entry>
@@ -307,8 +330,8 @@ TikTok: https://www.tiktok.com/@primevideobr</media:description>
    <media:thumbnail url="https://i2.ytimg.com/vi/yNFtVp4WT5o/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="83" average="5.00" min="1" max="5"/>
-    <media:statistics views="2407"/>
+    <media:starRating count="86" average="5.00" min="1" max="5"/>
+    <media:statistics views="2448"/>
    </media:community>
   </media:group>
  </entry>
@@ -331,7 +354,7 @@ TikTok: https://www.tiktok.com/@primevideobr</media:description>
    <media:description></media:description>
    <media:community>
     <media:starRating count="90" average="5.00" min="1" max="5"/>
-    <media:statistics views="2761"/>
+    <media:statistics views="2787"/>
    </media:community>
   </media:group>
  </entry>
@@ -353,31 +376,8 @@ TikTok: https://www.tiktok.com/@primevideobr</media:description>
    <media:thumbnail url="https://i3.ytimg.com/vi/rVFePIctGmU/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="89" average="5.00" min="1" max="5"/>
-    <media:statistics views="2513"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:YPP1BJXhFrE</id>
-  <yt:videoId>YPP1BJXhFrE</yt:videoId>
-  <yt:channelId>UCuNjvqjTzw9LcD9PVpTVWRA</yt:channelId>
-  <title>Aconteceu em Roma - Teaser Oficial | Prime Video</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=YPP1BJXhFrE"/>
-  <author>
-   <name>Prime Video Brasil</name>
-   <uri>https://www.youtube.com/channel/UCuNjvqjTzw9LcD9PVpTVWRA</uri>
-  </author>
-  <published>2026-12-18T14:06:37+00:00</published>
-  <updated>2026-12-18T14:06:37+00:00</updated>
-  <media:group>
-   <media:title>Aconteceu em Roma - Teaser Oficial | Prime Video</media:title>
-   <media:content url="https://www.youtube.com/v/YPP1BJXhFrE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i2.ytimg.com/vi/YPP1BJXhFrE/hqdefault.jpg" width="480" height="360"/>
-   <media:description>Uma nova história ambientada em Roma, sobre recomeços e um amor que chega quando você menos espera. Aconteceu em Roma, a partir de 26 de fevereiro no Prime Video.</media:description>
-   <media:community>
-    <media:starRating count="386" average="5.00" min="1" max="5"/>
-    <media:statistics views="22133"/>
+    <media:starRating count="90" average="5.00" min="1" max="5"/>
+    <media:statistics views="2522"/>
    </media:community>
   </media:group>
  </entry>
