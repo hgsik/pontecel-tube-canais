@@ -21,15 +21,15 @@
    <uri>https://www.youtube.com/channel/UCaXccGl0eQT2DnP3VAH40DQ</uri>
   </author>
   <published>2026-12-23T12:24:35+00:00</published>
-  <updated>2026-12-23T13:00:16+00:00</updated>
+  <updated>2026-12-24T06:57:43+00:00</updated>
   <media:group>
    <media:title>Vídeo completo relacionado!</media:title>
    <media:content url="https://www.youtube.com/v/1nJG8NkEKf4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
    <media:thumbnail url="https://i2.ytimg.com/vi/1nJG8NkEKf4/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="16" average="5.00" min="1" max="5"/>
-    <media:statistics views="258"/>
+    <media:starRating count="24" average="5.00" min="1" max="5"/>
+    <media:statistics views="325"/>
    </media:community>
   </media:group>
  </entry>
@@ -111,8 +111,8 @@ REFERÊNCIAS USADAS:
 - BARONE, João. 1942: O Brasil e sua guerra quase desconhecida. Editora Harper Collins, 2018
 - Força Expedicionária Brasileira | Verbete FGV CPDOC</media:description>
    <media:community>
-    <media:starRating count="491" average="5.00" min="1" max="5"/>
-    <media:statistics views="14650"/>
+    <media:starRating count="495" average="5.00" min="1" max="5"/>
+    <media:statistics views="14844"/>
    </media:community>
   </media:group>
  </entry>
@@ -135,7 +135,7 @@ REFERÊNCIAS USADAS:
    <media:description></media:description>
    <media:community>
     <media:starRating count="25" average="5.00" min="1" max="5"/>
-    <media:statistics views="431"/>
+    <media:statistics views="432"/>
    </media:community>
   </media:group>
  </entry>
@@ -240,7 +240,7 @@ REFERÊNCIAS USADAS:
 - FERREIRA, Jorge (org.). (2001), O populismo e sua história: debate e crítica 1a edição. Rio de Janeiro, Civilização Brasileira</media:description>
    <media:community>
     <media:starRating count="695" average="5.00" min="1" max="5"/>
-    <media:statistics views="15983"/>
+    <media:statistics views="16010"/>
    </media:community>
   </media:group>
  </entry>
@@ -367,8 +367,8 @@ REFERÊNCIAS USADAS:
 - BBC, via 24horas.cl. &quot;La accidentada historia de cómo se descubrieron en China los guerreros de terracota&quot;.
 - National Geographic. &quot;Emperor Qin&quot; e a cobertura sobre o exército de terracota.</media:description>
    <media:community>
-    <media:starRating count="658" average="5.00" min="1" max="5"/>
-    <media:statistics views="14741"/>
+    <media:starRating count="660" average="5.00" min="1" max="5"/>
+    <media:statistics views="14803"/>
    </media:community>
   </media:group>
  </entry>
@@ -500,7 +500,7 @@ REFERÊNCIAS USADAS:
 - CARNEIRO, Maria Luiza Tucci. Antissemitismo na Era Vargas. São Paulo: Brasiliense, 1987.</media:description>
    <media:community>
     <media:starRating count="1469" average="5.00" min="1" max="5"/>
-    <media:statistics views="45832"/>
+    <media:statistics views="45866"/>
    </media:community>
   </media:group>
  </entry>
@@ -634,8 +634,8 @@ REFERÊNCIAS USADAS:
 - PreparaEnem, &quot;Voto feminino no Brasil&quot;.
 - Jus.com.br, &quot;A origem do sufrágio feminino no Brasil&quot;, 2018.</media:description>
    <media:community>
-    <media:starRating count="596" average="5.00" min="1" max="5"/>
-    <media:statistics views="14273"/>
+    <media:starRating count="598" average="5.00" min="1" max="5"/>
+    <media:statistics views="14289"/>
    </media:community>
   </media:group>
  </entry>
