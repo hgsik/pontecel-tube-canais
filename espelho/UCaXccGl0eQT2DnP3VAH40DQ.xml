@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/ouG20nmTZ-0/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="18" average="5.00" min="1" max="5"/>
-    <media:statistics views="459"/>
+    <media:starRating count="19" average="5.00" min="1" max="5"/>
+    <media:statistics views="478"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="53" average="5.00" min="1" max="5"/>
-    <media:statistics views="726"/>
+    <media:statistics views="729"/>
    </media:community>
   </media:group>
  </entry>
@@ -153,8 +153,8 @@ PBS: ⁠Renúncia de Keir Starmer⁠
 Gazeta do Povo: ⁠Suprema Corte e tarifas de Trump⁠
 ONU: ⁠Resultados da COP31⁠</media:description>
    <media:community>
-    <media:starRating count="531" average="5.00" min="1" max="5"/>
-    <media:statistics views="10846"/>
+    <media:starRating count="536" average="5.00" min="1" max="5"/>
+    <media:statistics views="10887"/>
    </media:community>
   </media:group>
  </entry>
@@ -282,8 +282,8 @@ REFERÊNCIAS USADAS:
 - BARONE, João. 1942: O Brasil e sua guerra quase desconhecida. Editora Harper Collins, 2018
 - Força Expedicionária Brasileira | Verbete FGV CPDOC</media:description>
    <media:community>
-    <media:starRating count="556" average="5.00" min="1" max="5"/>
-    <media:statistics views="16634"/>
+    <media:starRating count="559" average="5.00" min="1" max="5"/>
+    <media:statistics views="16643"/>
    </media:community>
   </media:group>
  </entry>
@@ -410,8 +410,8 @@ REFERÊNCIAS USADAS:
 - CARVALHO, José Murilo de. (2002), Os bestializados: o Rio de Janeiro e a República que não foi 3 ed. São Paulo, Companhia das Letras.
 - FERREIRA, Jorge (org.). (2001), O populismo e sua história: debate e crítica 1a edição. Rio de Janeiro, Civilização Brasileira</media:description>
    <media:community>
-    <media:starRating count="726" average="5.00" min="1" max="5"/>
-    <media:statistics views="16768"/>
+    <media:starRating count="727" average="5.00" min="1" max="5"/>
+    <media:statistics views="16783"/>
    </media:community>
   </media:group>
  </entry>
@@ -539,7 +539,7 @@ REFERÊNCIAS USADAS:
 - National Geographic. &quot;Emperor Qin&quot; e a cobertura sobre o exército de terracota.</media:description>
    <media:community>
     <media:starRating count="670" average="5.00" min="1" max="5"/>
-    <media:statistics views="15182"/>
+    <media:statistics views="15190"/>
    </media:community>
   </media:group>
  </entry>
@@ -671,7 +671,7 @@ REFERÊNCIAS USADAS:
 - CARNEIRO, Maria Luiza Tucci. Antissemitismo na Era Vargas. São Paulo: Brasiliense, 1987.</media:description>
    <media:community>
     <media:starRating count="1486" average="5.00" min="1" max="5"/>
-    <media:statistics views="46948"/>
+    <media:statistics views="46965"/>
    </media:community>
   </media:group>
  </entry>
