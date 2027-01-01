@@ -28,8 +28,8 @@
    <media:thumbnail url="https://i4.ytimg.com/vi/ouG20nmTZ-0/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
-    <media:starRating count="19" average="5.00" min="1" max="5"/>
-    <media:statistics views="478"/>
+    <media:starRating count="20" average="5.00" min="1" max="5"/>
+    <media:statistics views="505"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="53" average="5.00" min="1" max="5"/>
-    <media:statistics views="729"/>
+    <media:statistics views="732"/>
    </media:community>
   </media:group>
  </entry>
@@ -154,7 +154,7 @@ Gazeta do Povo: ⁠Suprema Corte e tarifas de Trump⁠
 ONU: ⁠Resultados da COP31⁠</media:description>
    <media:community>
     <media:starRating count="536" average="5.00" min="1" max="5"/>
-    <media:statistics views="10887"/>
+    <media:statistics views="11022"/>
    </media:community>
   </media:group>
  </entry>
@@ -283,7 +283,7 @@ REFERÊNCIAS USADAS:
 - Força Expedicionária Brasileira | Verbete FGV CPDOC</media:description>
    <media:community>
     <media:starRating count="559" average="5.00" min="1" max="5"/>
-    <media:statistics views="16643"/>
+    <media:statistics views="16693"/>
    </media:community>
   </media:group>
  </entry>
@@ -411,7 +411,7 @@ REFERÊNCIAS USADAS:
 - FERREIRA, Jorge (org.). (2001), O populismo e sua história: debate e crítica 1a edição. Rio de Janeiro, Civilização Brasileira</media:description>
    <media:community>
     <media:starRating count="727" average="5.00" min="1" max="5"/>
-    <media:statistics views="16783"/>
+    <media:statistics views="16807"/>
    </media:community>
   </media:group>
  </entry>
@@ -539,7 +539,7 @@ REFERÊNCIAS USADAS:
 - National Geographic. &quot;Emperor Qin&quot; e a cobertura sobre o exército de terracota.</media:description>
    <media:community>
     <media:starRating count="670" average="5.00" min="1" max="5"/>
-    <media:statistics views="15190"/>
+    <media:statistics views="15194"/>
    </media:community>
   </media:group>
  </entry>
@@ -670,8 +670,8 @@ REFERÊNCIAS USADAS:
 - Linha do tempo do Holocausto, Museu do Holocausto da Flórida (mchekc.org).
 - CARNEIRO, Maria Luiza Tucci. Antissemitismo na Era Vargas. São Paulo: Brasiliense, 1987.</media:description>
    <media:community>
-    <media:starRating count="1486" average="5.00" min="1" max="5"/>
-    <media:statistics views="46965"/>
+    <media:starRating count="1487" average="5.00" min="1" max="5"/>
+    <media:statistics views="46990"/>
    </media:community>
   </media:group>
  </entry>
